@@ -1,0 +1,85 @@
+filters:
+  and:
+    - file.inFolder("Projects/PranRakshak")
+    - file.ext == "md"
+properties:
+  sectionId:
+    displayName: Marker
+  section:
+    displayName: Section
+  type:
+    displayName: Type
+  status:
+    displayName: Status
+  updatedAt:
+    displayName: Updated
+views:
+  - type: table
+    name: All PranRakshak Notes by Section
+    order:
+      - sectionId
+      - file.name
+      - section
+      - type
+      - status
+      - updatedAt
+    sort:
+      - property: sectionId
+        direction: ASC
+  - type: table
+    name: Navigation Hubs (MOCs)
+    filters:
+      and:
+        - or:
+            - type == "moc"
+            - type == "project-index"
+            - type == "state"
+            - type == "decisions"
+    order:
+      - sectionId
+      - file.name
+      - section
+      - status
+  - type: table
+    name: Architecture & Engineering Specs
+    filters:
+      and:
+        - file.inFolder("Projects/PranRakshak/01-Architecture")
+    order:
+      - file.name
+      - type
+      - status
+      - updatedAt
+  - type: table
+    name: Roadmap & Blockers
+    filters:
+      and:
+        - file.inFolder("Projects/PranRakshak/03-Roadmap")
+    order:
+      - file.name
+      - type
+      - status
+      - updatedAt
+  - type: table
+    name: Track Record & Audits
+    filters:
+      and:
+        - file.inFolder("Projects/PranRakshak/02-Track-Record")
+    order:
+      - file.name
+      - type
+      - status
+      - updatedAt
+  - type: table
+    name: Session Logs
+    filters:
+      and:
+        - file.inFolder("Projects/PranRakshak/05-Sessions")
+    order:
+      - file.name
+      - date
+      - branch
+      - status
+    sort:
+      - property: file.name
+        direction: DESC
