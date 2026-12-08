@@ -72,6 +72,8 @@ A core engineering principle of PRAN RAKSHAK ([[DECISIONS#ADR-002 · Strict Evid
 
 ## 🚦 Live Pulse (Quick Links)
 
+- **🔥 Stage 3 Deliverable (Due Dec 20, 2026):**
+  - [[03-Roadmap/Stage-3-PPT-And-Video-Submission-Blueprint|Stage 3 12-Slide PPT & Hardware Demo Video Submission Blueprint]]
 - **Review New Core Specifications:**
   - [[01-Architecture/BLE-Active-Airflow-Leak-Pinpointing-Spec|BLE + Active-Airflow Gas-Leak Pinpointing Specification]]
   - [[01-Architecture/Mine-Digital-Clone-And-Simulator-Spec|Mine Digital Clone (2D + 2.5D Isometric) & Physics Simulator Specification]]
