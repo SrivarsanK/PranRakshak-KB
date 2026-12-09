@@ -78,6 +78,8 @@ A core engineering principle of PRAN RAKSHAK ([[DECISIONS#ADR-002 · Strict Evid
   - [[01-Architecture/BLE-Active-Airflow-Leak-Pinpointing-Spec|BLE + Active-Airflow Gas-Leak Pinpointing Specification]]
   - [[01-Architecture/Mine-Digital-Clone-And-Simulator-Spec|Mine Digital Clone (2D + 2.5D Isometric) & Physics Simulator Specification]]
 - **Research & First-Principles Foundation:**
+  - [[04-Research/Master-Source-And-Findings-Index|Master Source, PDF Path & Extracted Findings Index (`293` Sources)]]
+  - [[04-Research/Deep-Research-Empirical-Synthesis-And-Audit|Flagship 57-PDF + 184-Article Empirical Synthesis & Spec Audit (`ADR-015`)]]
   - [[04-Research/First-Principles-Deep-Whys|First-Principles Deep Analysis of Why's]]
   - [[04-Research/Indian-Gas-And-Mine-Accident-Case-Studies|Indian Mine & Industrial Gas Leak Case Studies (Telangana, TN & Pan-India)]]
   - [[04-Research/Literature-Review-Gas-Leak-Localization|Literature Review: Advection-Dispersion, STE & BLE Tunnel Propagation]]

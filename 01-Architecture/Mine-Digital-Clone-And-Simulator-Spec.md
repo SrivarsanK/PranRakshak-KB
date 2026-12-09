@@ -5,7 +5,7 @@ section: "01-Architecture"
 sectionId: "SEC-01"
 status: approved-draft
 date: "2026-12-08"
-updatedAt: "2026-12-08T21:42:00+05:30"
+updatedAt: "2026-12-09T16:22:00+05:30"
 tags:
   - architecture
   - spec
@@ -84,27 +84,27 @@ flowchart TB
 
 ```json
 {
-  "mine_id": "sccl-demo-gallery-01",
-  "name": "Return Airway & Crosscut Split Demo",
-  "ambient": { "temp_c": 30.0, "pressure_pa": 100500, "gas": "CH4", "c_bg_ppm": 20.0 },
-  "thresholds": { "abs_ppm": 250.0, "slope_ppm_s": 15.0 },
+  "mine_id": "sccl-adriyala-gate-demo-01",
+  "name": "SCCL Adriyala-Scaled Drift & Crosscut Split Demo",
+  "ambient": { "temp_c": 32.0, "pressure_pa": 100500, "rh_pct": 92.0, "gas": "CH4", "c_bg_ppm": 20.0 },
+  "thresholds": { "abs_ppm": 250.0, "slope_ppm_s": 15.0, "vod_inhibit_ch4_pct": 4.0 },
   "nodes": [
-    { "id": 1, "label": "N1 (Intake Portal)", "x": 0.0,  "y": 0.0,  "z": 0.0, "tau_s": 4.5 },
-    { "id": 2, "label": "N2 (Drift Mid)",     "x": 30.0, "y": 0.0,  "z": 0.0, "tau_s": 4.5 },
-    { "id": 3, "label": "N3 (90° Corner)",    "x": 60.0, "y": 0.0,  "z": 0.0, "tau_s": 4.5, "is_corner_relay": true },
-    { "id": 4, "label": "N4 (Return Exit)",   "x": 60.0, "y": 30.0, "z": 1.5, "tau_s": 4.5 }
+    { "id": 1, "label": "N1 (Intake Portal)", "x": 0.0,  "y": 0.0,  "z": 0.0, "tau_s": 4.5, "antenna_pol": "VVV" },
+    { "id": 2, "label": "N2 (Drift Mid)",     "x": 25.0, "y": 0.0,  "z": 0.0, "tau_s": 4.5, "antenna_pol": "VVV" },
+    { "id": 3, "label": "N3 (90° Corner)",    "x": 50.0, "y": 0.0,  "z": 0.0, "tau_s": 4.5, "is_corner_relay": true, "antenna_pol": "VVV" },
+    { "id": 4, "label": "N4 (Return Exit)",   "x": 50.0, "y": 25.0, "z": 1.5, "tau_s": 4.5, "antenna_pol": "VVV" }
   ],
   "segments": [
-    { "id": "S1", "from": 1, "to": 2, "length_m": 30.0, "area_m2": 6.0, "dh_m": 2.4, "friction_f": 0.045 },
-    { "id": "S2", "from": 2, "to": 3, "length_m": 30.0, "area_m2": 6.0, "dh_m": 2.4, "friction_f": 0.045 },
-    { "id": "S3", "from": 3, "to": 4, "length_m": 30.0, "area_m2": 6.0, "dh_m": 2.4, "friction_f": 0.045, "bend_deg_at_entry": 90 }
+    { "id": "S1", "from": 1, "to": 2, "length_m": 25.0, "area_m2": 17.16, "dh_m": 4.04, "friction_f": 0.065, "kappa_d": 2.4 },
+    { "id": "S2", "from": 2, "to": 3, "length_m": 25.0, "area_m2": 17.16, "dh_m": 4.04, "friction_f": 0.065, "kappa_d": 2.4 },
+    { "id": "S3", "from": 3, "to": 4, "length_m": 25.0, "area_m2": 17.16, "dh_m": 4.04, "friction_f": 0.065, "kappa_d": 3.0, "bend_deg_at_entry": 90 }
   ],
   "fans": [
-    { "id": "F1", "at_node": 1, "u_base_ms": 0.60, "u_boost_ms": 1.50, "spinup_tau_s": 5.0 }
+    { "id": "F1", "at_node": 1, "u_base_ms": 1.00, "u_boost_ms": 2.20, "spinup_tau_s": 5.0 }
   ]
 }
 ```
-*Note: Switching `"length_m": 1.8, "area_m2": 0.0177, "dh_m": 0.15` maps the exact same Digital Clone onto a `3.6 m` × `Ø150 mm` physical PVC Stage 3 demo tunnel.*
+*Note: Switching `"length_m": 1.8, "area_m2": 0.0177, "dh_m": 0.15, "friction_f": 0.028, "kappa_d": 1.0, "u_base_ms": 0.55, "u_boost_ms": 2.10` maps the exact same Digital Clone onto the `3.6 m` × `Ø150 mm` physical PVC Stage 3 demo tunnel (`Re > 4,500`), whereas SCCL Adriyala full gate uses `5.2×3.3 m = 17.16 m²` and CMR minimum `1.0 m/s`.*
 
 ---
 
@@ -112,20 +112,21 @@ flowchart TB
 
 To prove localization accuracy truthfully (without "cheating" by passing ground-truth $x_s$ to the solver!), the simulator models four real physical imperfections:
 
-1. **Fan Inertia & Branched Airflow Network Solver:**
-   - Fan velocity follows first-order rotor/air-column inertia:
+1. **Fan Inertia, Psychrometric Density & Branched Airflow Network Solver (`Novella-Rodríguez 2022`, `Vent Model Cal 2018`, `Casota 2026`):**
+   - Fan velocity follows first-order rotor/air-column inertia (`L_f dQ/dt = H(t) - R Q|Q|`, settling `~1–3 s` on lab PWM ducts, `3–10 s` on industrial drives):
      $$\frac{\mathrm{d}u_{\text{fan}}}{\mathrm{d}t} = \frac{u_{\text{cmd}}(t) - u_{\text{fan}}(t)}{\tau_{\text{fan}}}$$
-   - At every junction $v$, branch velocities $u_e(t)$ satisfy incompressible continuity $\sum_{e \in \text{in}(v)} A_e u_e = \sum_{e \in \text{out}(v)} A_e u_e$ weighted by airway Atkinson resistance $R_e \propto \frac{f_e L_e}{D_{h,e} A_e^2}$.
-2. **1D Finite-Volume Advection–Taylor-Dispersion Solver (`Δx = 0.25 m`, `Δt = 0.05 s`):**
-   - Updates cell concentrations $C_i^n$ along each segment with first-order upwind advection + central-difference Taylor dispersion $D_x(u) = 10.1\,(D_h/2)\,|u|\sqrt{f/8}$ + point leak source $\frac{Q_{\text{true}}(t)}{A \, \Delta x}$ at cell containing $x_{s,\text{true}}$.
+   - Air density $\rho(T, P, \text{RH})$ is updated dynamically via psychrometric state (deep-mine `46–90% RH` / `400 K` zones shift $\rho$ by up to `28%`), and at every junction $v$, branch velocities $u_e(t)$ satisfy incompressible continuity $\sum_{e \in \text{in}(v)} A_e u_e = \sum_{e \in \text{out}(v)} A_e u_e$ weighted by Atkinson resistance $R_e = \frac{\rho f_{D,e} \Pi_e L_e}{8 A_e^3}$ with **`±15%`** field calibration uncertainty tolerance (`Vent_Model_Cal_2018`) and mandatory cotree-branch coverage (`n - m + k - 1` sensors per `Liu 2022`).
+2. **1D Finite-Volume Advection–Calibrated-Dispersion Solver (`Δx = 0.25 m`, `Δt = 0.05 s`) + Tamper-Evident Ledger:**
+   - Updates cell concentrations $C_i^n$ along each segment with upwind advection + central-difference calibrated Taylor dispersion $D_x(u) = \kappa_D \cdot 10.1\,(D_h/2)\,|u|\sqrt{f_D/8}$ (`κ_D = 1.0` smooth PVC vs `2.0–3.5` rough rock drifts `[Pastore 2024]`, `12–33×` in cavity workings) + point leak source $\frac{Q_{\text{true}}(t)}{A \, \Delta x}$ at cell containing $x_{s,\text{true}}$. Also acts as the forward model in `pinpoint_solver.py` to correct moderate-Péclet skewness (`D2`).
    - Junction mixing boundary condition: concentration entering all outgoing branches of junction $v$ equals the flow-weighted mean of incoming branches:
      $$C_{\text{junction}}(v) = \frac{\sum_{e \in \text{in}(v)} A_e u_e C_e(L_e)}{\sum_{e \in \text{in}(v)} A_e u_e}$$
+   - `blackbox_store.py` appends hash-chained tamper-evident SQLite records for every alert, threshold trigger, sensor freeze/tamper event, and VoD action (`Pike River` / `UBB` audit lesson).
 3. **Virtual ESP32-C3 Sensor & Firmware Twin:**
-   - Applies true sensor diffusion lag $\tau_{s,\text{true}} \dot{C}_{\text{sens}} + C_{\text{sens}} = C(x_{\text{node}}, t) + \eta_C(t)$ (Gaussian + $1/f$ drift noise) and Pitot noise $\eta_{\Delta P}(t)$ + wall-profile bias $1/\alpha_{v,\text{true}}$.
-   - Runs the **exact same `10 Hz` ring-buffer edge algorithm** defined in [[01-Architecture/BLE-Active-Airflow-Leak-Pinpointing-Spec#4.1 On-Node `10 Hz` Edge Processing (`ESP32-C3`, `4 KB` Static Ring Buffer)|Section 4.1 of the BLE Pinpointing Spec]] to emit binary `8-byte` payloads.
-4. **Virtual BLE Mesh Waveguide & Jitter Channel:**
-   - Computes per-hop path loss using `Emslie` straight-tunnel loss (`~0.35 dB/m` @ `2.4 GHz`) + `30 dB` penalty across any `90°` corner lacking a `is_corner_relay` node.
-   - Applies Bernoulli packet drop $p_{\text{drop}}(\text{SNR})$ and random multi-hop queueing delay $\Delta t_{\text{BLE}} \sim \text{Gamma}(k_{\text{hops}}, \theta)$ (`0.2–8.0 s`) before delivering surviving PDUs to `pdu_router.py`.
+   - Applies true sensor diffusion lag ($\tau_s = T_{90}/\ln 10$) via $\tau_{s,\text{true}} \dot{C}_{\text{sens}} + C_{\text{sens}} = C(x_{\text{node}}, t) + \eta_C(t)$ (Gaussian + $1/f$ drift + ceiling saturation), Pitot noise $\eta_{\Delta P}(t)$ (modeling `SDP810` `0.1 Pa` zero uncertainty & `3:1` Venturi gain) + wall-profile bias $1/\alpha_{v,\text{true}}$.
+   - Runs the **exact same `10 Hz` Savitzky–Golay smoothed deconvolution & ring-buffer edge algorithm** defined in [[01-Architecture/BLE-Active-Airflow-Leak-Pinpointing-Spec#4.1 On-Node `10 Hz` Edge Processing (`ESP32-C3`, `4 KB` Static Ring Buffer)|Section 4.1 of the BLE Pinpointing Spec]] to emit binary `8-byte` payloads.
+4. **Virtual BLE Mesh Waveguide, Corner & Vehicle-Fade Channel (`Guan 2012`, `Jacksha & Zhou 2016`, `Ripple 2026`, `Baert 2018`):**
+   - Computes two-regime `2.4 GHz` path loss: near-zone log-distance ($d_0 = 1\text{ m}, n = 2.0\text{–}2.9$) transitioning to far-zone tunnel waveguide slope **`0.0695–0.0859 dB/m`** (`Guan 2012`), plus lognormal shadowing ($\sigma = 2.75\text{–}4.17\text{ dB}$), transient passing-vehicle fades (`21.4–32.1 dB`), and `90°` corner attenuation of **`27–47 dB` (`VVV`)** or **`40–58 dB` (`HHH/HHL`)** across unbridged junctions (`Jacksha & Zhou 2016`).
+   - Applies Bernoulli packet drop $p_{\text{drop}}(\text{SNR})$ and experimental multi-hop queue delay (`~23.65 ms` 1-hop RTT baseline scaling to `0.2–8.0 s` under `20 ms` backoff/retries `[Baert 2018]`) before delivering surviving unsegmented PDUs to `pdu_router.py`.
 
 ---
 

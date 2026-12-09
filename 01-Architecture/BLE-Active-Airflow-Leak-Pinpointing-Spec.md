@@ -5,7 +5,7 @@ section: "01-Architecture"
 sectionId: "SEC-01"
 status: approved-draft
 date: "2026-12-08"
-updatedAt: "2026-12-08T21:42:00+05:30"
+updatedAt: "2026-12-09T16:20:00+05:30"
 tags:
   - architecture
   - spec
@@ -30,7 +30,7 @@ tags:
 
 ## 1. System Overview & Two-Stage Operational Flow
 
-PRAN RAKSHAK deploys sequential **Fixed ESP32-C3 Sensing Nodes** (`N1, N2, ..., Nk`) spaced every $L \in [15, 50]\text{ m}$ (or $L \in [1.5, 4.0]\text{ m}$ in a scaled benchtop test tunnel) along ventilated underground roadways, civil tunnel ducts, or industrial pipe corridors, communicating over multi-hop **ESP-BLE-MESH** to an offline **Raspberry Pi 4 Node** at the section portal.
+PRAN RAKSHAK deploys sequential **Fixed ESP32-C3 Sensing Nodes** (`N1, N2, ..., Nk`) spaced every $L \in [15, 25]\text{ m}$ in underground tunnels (`97.8%` mesh connectivity vs. `45.5%` at `50 m` per `Ripple [2026]`, expandable to `30–40 m` only along flat unobstructed LOS ducts; or $L \in [1.5, 4.0]\text{ m}$ in a scaled benchtop test tunnel) along ventilated underground roadways, civil tunnel ducts, or industrial pipe corridors, communicating over multi-hop **ESP-BLE-MESH** (`+4 dBm` TX, vertical antenna orientation) to an offline **Raspberry Pi 4 Node** at the section portal.
 
 ```mermaid
 sequenceDiagram
@@ -56,10 +56,10 @@ sequenceDiagram
 ```
 
 ### Design Invariants
-1. **Fail-Safe Progressive Alerting:** Stage A (`< 5 s`) warns local workers via on-node buzzer/strobe and gives specialists the guaranteed `[Node A, Node B]` zone immediately; Stage B (`25–60 s`) refines to exact meters $\hat{x}_s \pm \sigma_x$. If turbulence degrades Stage B confidence below threshold, UI retains Stage A bracket without silent failure.
-2. **Unidirectional Dilution Probe Only:** Airflow is **never** reversed into explosive $\text{CH}_4$ zones. The mandatory emergency **Ventilation-on-Demand (VoD) dilution boost** ($u_1 \to u_2 > u_1$) serves simultaneously as hazard mitigation and localization probe.
-3. **Zero BLE Clock Synchronization:** Because pressure/velocity changes propagate at acoustic speed ($c \approx 343\text{ m/s}$) while gas concentration fronts advect at wind speed ($u \approx 0.4\text{–}3.0\text{ m/s}$), each ESP32-C3 measures $\int_{t_{\text{flow}}}^{t_{50}} u_B(\tau)\,\mathrm{d}\tau$ locally on its own crystal timer. Multi-hop BLE packet delay (`0.5–10 s`) introduces **zero distance error**.
-4. **Waveguide-Aware Node Placement:** Per `Emslie, Lagace & Strong (1975)`, straight drifts support `25–45 m` `2.4 GHz` BLE hops, while **every `90°` crosscut bend or T-junction must host a node** to bridge `25–40 dB` corner diffraction loss and observe branch airflow splits.
+1. **Fail-Safe Progressive Alerting:** Stage A (`< 5 s`) warns local workers via on-node buzzer/strobe and gives specialists the guaranteed `[Node A, Node B]` zone immediately; Stage B (`25–60 s`) refines to exact meters $\hat{x}_s \pm \sigma_x$. If turbulence, low SNR, or unsteady $Q(t)$ violates Stage B confidence gates, UI retains Stage A bracket without silent failure.
+2. **Unidirectional Transient Dilution Probe + Thermal/Goaf Interlocks:** Airflow is **never** reversed into explosive $\text{CH}_4$ zones (`CS_Reversal_Vent_Gas_2025`, Soma `301` fatalities). The emergency **VoD dilution boost** ($u_1 \to u_2 > u_1$) remains strictly **transient (`25–60 s` pulse, never sustained boost)** in spontaneous-combustion seams (since sustained `+11–12.5%` boost tripled goaf CO `19.2 → 59.7 ppm` `[Tutak & Brodny, 2020]`) and **aborts boost automatically** if upwind sensors detect near-UEL $\text{CH}_4$ ($\ge 4\%$, avoiding `[Li et al., 2023]` `15.5–23% → 8.8–9.8%` explosive pass-through) or un-wetted coal dust explosions (`80 g/m³` floor).
+3. **Zero BLE Clock Synchronization:** Because pressure/velocity changes propagate at acoustic speed ($c \approx 343\text{ m/s}$) while gas concentration fronts advect at wind speed ($u \approx 0.55\text{–}3.0\text{ m/s}$), each ESP32-C3 measures $\int_{t_{\text{flow}}}^{t_{50}} u_B(\tau)\,\mathrm{d}\tau$ locally on its own crystal timer. Multi-hop BLE packet delay (`0.5–10 s`) introduces **zero distance error**, while `11-byte` unsegmented framing avoids BLE Mesh `10 s` SAR timeouts (`Espressif FAQ §2.8, §5.3`).
+4. **Waveguide-Aware Node Placement (`VVV` Polarization + Junction Relays):** Per `Jacksha & Zhou (2016)`, `2.4 GHz` `90°` corner loss spans **`27–47 dB` for vertical (`VVV`) antennas** (`27–28 dB` smooth concrete / high-seam coal, `47 dB` rough shotcrete) vs **`40–58 dB` for horizontal (`HHH/HHL`) antennas**. **Rule:** Mount antennas vertically (`VVV`) on ribs (`1.2 m+` height), cap spacing at $L \le 25\text{ m}$, and **place a relay node at every `90°` bend / T-junction (`< 10–20 m`)**.
 
 ---
 
@@ -67,15 +67,15 @@ sequenceDiagram
 
 ### 2.1 Fixed ESP Sensing Node (~₹850–1,250 Prototype BOM)
 
-| Subsystem | Selected Component / Interface | Engineering Rationale |
+| Subsystem | Selected Component / Interface | Engineering Rationale (Empirically Audited) |
 |---|---|---|
-| **MCU + BLE 5.0 Radio** | `ESP32-C3-WROOM-02-N4` (`160 MHz` RISC-V, `400 KB` SRAM) | Built-in BLE 5.0 / ESP-BLE-MESH (`₹0` external radio cost); plenty of RAM for `4 KB` `10 Hz` ring buffer. |
-| **Toxic Gas Sensing ($\text{CO} / \text{H}_2\text{S}$)** | Continuous 3-electrode electrochemical modules (e.g., Winsen `ZE07-CO` / `ME2-CO` + conditioned `H2S` AFE `0–3.3 V`, $\tau_s \le 8\text{ s}$) | `< 5 mW` continuous draw, linear output, zero arcing relay, fast transient tracking (replaces incompatible `150 s` relay-cycled `MQ-7B`). |
-| **Flammable Gas Sensing ($\text{CH}_4$)** | Low-power MEMS MOS (`Figaro TGS2611-E00`, `~280 mW` with flame-arrestor cap) or NDIR module (`SGX INIR2-ME5`); `MQ-4` allowed only on mains-powered bench duct | Mounted near **tunnel roof/crown** to intercept buoyant $\text{CH}_4$ roof layers (`Bakke & Leach` $L_N < 5$). |
-| **Solid-State Airflow Speed & Direction** | Bidirectional 3D-printed Pitot/Venturi ports behind sintered dust filter + I2C MEMS differential pressure sensor (`XGZP6897D` or `Sensirion SDP810-125Pa`, `±125 Pa`) *(Bench `<0.4 m/s` option: shrouded dual-NTC thermal bridge)* | **Zero moving parts** (immune to wet coal-dust bearing seizure), **zero exposed hot filament**, `< 6 mW` active (`< 10 µW` sleep), signed $\Delta P$ gives both flow direction and speed. |
-| **Environmental Compensation** | `Sensirion SHT40` or `Bosch BME280` (I2C) | Corrects electrochemical/MOS temperature-humidity drift and computes true air density $\rho_{\text{air}}(T, P)$ for Pitot speed. |
-| **Autonomous Local Warning** | `85+ dB` Piezo Buzzer + High-Intensity Red/Amber LED Strobe (`AO3400A` low-side MOSFET) | Protects contract/nearby workers immediately even if BLE gateway is unreachable. |
-| **Sustainable Power** | Single-cell **`3.2 V LiFePO4`** (`26650 / 18650`, `3000 mAh`) trickle-charged from `12/24 V` tunnel DC feeder (or standalone solar/bench charger) | **Direct `3.2–3.3 V` ESP32-C3 supply** (eliminates lossy `5V→3.3V` LDO heat), thermally non-explosive chemistry, `2,000–4,000` charge cycles (`8–10 yr` lifespan). |
+| **MCU + BLE 5.0 Radio** | `ESP32-C3-WROOM-02-N4` (`160 MHz` RISC-V, `400 KB` SRAM, `+4 dBm`+ TX, vertical `VVV` antenna) | Built-in BLE 5.0 / ESP-BLE-MESH `1 Mbps` ADV (`₹0` external radio); `4 KB` RAM handles `10 Hz` deconvolution buffer; vertical mount saves `13–20 dB` at corners. |
+| **Toxic & Industrial Gas ($\text{CO} / \text{H}_2\text{S}$ + Horizon 1 $\text{NH}_3 / \text{O}_2$)** | Continuous 3-electrode electrochemical cells (`Alphasense` + `10 µA LMP91000` AFE `±0.6 ppm`, or Winsen `ZE07-CO`/`ME2-CO`, `CO` span up to `2,000–5,000 ppm`, $\tau_s = T_{90}/2.3026 \le 10\text{ s}$) + modular `NH3` & `O2` (`>19.5%`) slots | `< 5 mW` continuous draw, zero arcing relay, wide ceiling prevents Pike `2.96%` / Karadon `100 ppm` / Soma `500 ppm` clipping; `NH3`/`O2` cover Tiruvallur/Ennore/Hosur Horizon 1 industrial sites (`D6`, `D7`). |
+| **Flammable Gas Sensing ($\text{CH}_4$)** | Certified `Ex` O2-independent NDIR (`SGX INIR2-ME5`, `10 ppm` res, `T90 ≤ 30 s` $\implies \tau_s = 13.03\text{ s}$); **`MQ-4` / heated `TGS2611-E00` (`200–500 °C`, `~750 mW/ch`) restricted strictly to bench mains / Horizon 1 only** | Mounted near **tunnel roof/crown** (`Bakke & Leach` $L_N < 5$); NDIR avoids `2.5–2.8%` pellistor poisoning (`Pike Vol 2`), `36%` electrical ignition share (`Ray et al. 2022`), and high MOX battery draw (`Palacin 2019`). |
+| **Solid-State Airflow Speed & Direction** | **`Sensirion SDP810-125Pa`** (`< 0.01 Pa` min floor, `0.5 ms` I2C, `3.8 mA` — or **`SDP810-500Pa`** in `> 14 m/s` aux ducts) paired with: **(a) `3:1` 3D-printed Venturi (`9×` $\Delta P$ boost)** on `Ø150 mm` bench duct; **(b) dual-NTC thermal bridge below `0.7–1.0 m/s`** in large drifts, protected by hydrophobic PTFE filter (`IP67`, self-draining downward ports) | Empirical audit (`D5`, `W6_008–009`) showed bare Pitot $\Delta P = 0.09\text{ Pa}$ at `0.4 m/s` fails `0.1 Pa` zero spec (`-100..+45%` err); `3:1` Venturi cuts bench error to `±1.9%..7.8%`; beats piezo `XGZP6897D` on drift/hysteresis. |
+| **Environmental Compensation** | `Sensirion SHT40` or `Bosch BME280` (I2C, up to `100% RH` conformal protected) | Corrects electrochemical/MOS drift and computes live psychrometric $\rho_{\text{air}}(T, P, \text{RH})$ (`32–33 °C @ 100% RH` Adriyala / `400 K` heating shifts $\rho$ by `28%`). |
+| **Autonomous Local Warning** | `85+ dB` Piezo Buzzer + High-Intensity Red/Amber LED Strobe (`AO3400A`; coal mines require `SR EN 60079-28 "op is"` optical `≤ 35 mW` / `≤ 5 mW/mm²`) | Eliminates silent/absent face alarm failure seen in Karadon (`30` dead), Tiruvallur (`18` dead), Hosur (`3` dead), and Tabas (`51` dead). |
+| **Sustainable Power** | **`3.2 V LiFePO4`** (`3000 mAh`, `2,000–4,000` cycles) trickle-charged from tunnel DC feeder (battery backup prevents breaker-trip blackout blindness seen at Pike/Soma/Grosvenor; coal Horizon 2/3 requires `CIMFR Ex ia` current-limiting barriers per `IEC 60079-11:2024`) | Direct `3.2–3.3 V` supply eliminates LDO loss; battery ride-through guarantees continuous alerting even when `1.25%`/`2%` CH4 safety relays cut mains power. |
 
 ### 2.2 Raspberry Pi 4 Portal / Control Node
 - **Hardware:** `Raspberry Pi 4 Model B (4 GB)` + `64 GB` Industrial microSD + built-in `BCM43455` BLE 5.0 (or USB BLE 5.0 long-range dongle at tunnel portal) + `1.3" SH1106` local status OLED + `85 dB` portal siren + Relay / RS-485 Modbus / PWM output to auxiliary fan VFD (or passive VoD observer mode).
@@ -97,7 +97,7 @@ In **Bluetooth Mesh (`Mesh Profile v1.0.1`)**, a Lower Transport Unsegmented Acc
 | `2..3` | `dc_dt_dps` | `int16` | `0.1 ppm/s` signed concentration slope | `-3,276.8 .. +3,276.7 ppm/s` |
 | `4..5` | `u_cms` | `int16` | `0.01 m/s` signed airspeed (`+` = canonical $A \to B$, `-` = reverse) | `-327.68 .. +327.67 m/s` |
 | `6` | `batt_mv20` | `uint8` | `20 mV` per LSB (`160 = 3.20 V`) | `0.00 .. 5.10 V` |
-| `7` | `status_flags` | `uint8` | `b0`: gas fault (`>60 s` flatline/out-of-range)<br/>`b1`: airflow sensor fault<br/>`b2`: low battery (`<3.00 V`)<br/>`b3`: local alarm active<br/>`b4..b5`: primary gas ID (`0=CH4, 1=CO, 2=H2S`)<br/>`b6..b7`: ambient temp bin | Bitmask |
+| `7` | `status_flags` | `uint8` | `b0`: gas fault (saturated/flatline freeze `>60 s` or tamper spike vs `u_B`)<br/>`b1`: airflow sensor fault / condensate lock<br/>`b2`: low battery (`<3.00 V`)<br/>`b3`: local alarm active<br/>`b4..b5`: gas ID (`0=CH4, 1=CO, 2=H2S, 3=NH3/O2`)<br/>`b6`: VoD safety inhibit (`CH4 ≥ 4%` or high-CSC CO rise)<br/>`b7`: ambient temp/RH warn | Bitmask |
 
 ### 3.2 Opcode `0xC2` — `OP_ALERT` (Immediate on Stage A trigger; transmitted `3×` at `0, 350, 900 ms`)
 | Byte Offset | Field | Type | Scale / Encoding |
@@ -131,11 +131,13 @@ Every $\Delta t_s = 0.10\text{ s}$ (`10 Hz`):
    With zero-offset-calibrated differential pressure $\Delta P[k]$ ($\text{Pa}$) and ambient density $\rho_{\text{air}} = \frac{P_{\text{abs}}}{R_{\text{specific}} T_K}$:
    $$u_{\text{raw}}[k] = \begin{cases} 0, & |\Delta P[k]| < \Delta P_{\text{deadband}} \text{ (typ. } 0.15\text{ Pa)} \\ \operatorname{sgn}(\Delta P[k]) \, C_d \sqrt{\dfrac{2\,|\Delta P[k]|}{\rho_{\text{air}}}}, & \text{otherwise} \end{cases}$$
 
-2. **Causal Smoothing & Derivative Filter (`9-point`, `0.9 s` Causal Quadratic Savitzky–Golay):**
-   Produces filtered concentration $\bar{C}[k]$, first derivative $\dot{\bar{C}}[k]$, and filtered airspeed $u[k]$ without future-sample lookahead during real-time detection.
+2. **Causal Smoothing & Derivative Filter (`9-point`, `0.9 s` Causal Quadratic Savitzky–Golay BEFORE Deconvolution):**
+   Raw finite differences on `10 Hz` quantized samples amplify sensor noise by $\tau_s / \Delta t_s \approx 50\text{–}150\times$ (`D2`, `B2_Xie_2026`). Therefore, ESP32-C3 MUST smooth $\bar{C}[k]$ and $\dot{\bar{C}}[k]$ via causal Savitzky–Golay (with optional level-5 smoothing for noisy MOX channels) **before** applying lag compensation. For resistive MOX channels (`MQ-4` on benchtop), convert $R_s$ (`10–500 kΩ`) to calibrated linearized $\text{ppm}$ **before** smoothing/differentiating (`D5`).
 
-3. **First-Order Chemical Sensor Lag Deconvolution:**
-   Compensates porous cap / electrolyte diffusion time constant $\tau_s$ (measured once on bench step-gas exposure):
+3. **First-Order Chemical Sensor Lag Deconvolution ($T_{90} \to \tau_s$ Identity):**
+   Datasheets report $T_{90}$ (`90%` step rise time), which for a first-order cell ($1 - e^{-T_{90}/\tau_s} = 0.90$) converts strictly as:
+   $$\tau_s = \frac{T_{90}}{\ln(10)} \approx \frac{T_{90}}{2.3026} \approx 0.4343\,T_{90}$$
+   *(Measured empirically **with** the dust/flameproof filter cap installed `[B6_Stoicuta_2023, pp. 18–20]` — e.g., `INIR-ME5` $T_{90} = 30\text{ s} \implies \tau_s = 13.03\text{ s}$; mistakenly plugging `T90` directly causes `+130.3%` step overshoot and `-17 s` premature $t_{50}$ bias!)*
    $$\hat{C}[k] = \max\!\left(0,\; \bar{C}[k] + \tau_s \, \dot{\bar{C}}[k]\right)$$
 
 4. **Asymmetric Quiet-Air Baseline Tracker ($C_{\text{bg}}$):**
@@ -176,15 +178,19 @@ Point sensors mounted near the tunnel crown/rib measure local velocity $u_{\text
 $$\hat{d}_{\text{adv}} = \hat{\alpha}_v \, I_{50,B}, \qquad \sigma_{\text{adv}} = \sqrt{(\hat{\alpha}_v |u_2| \sigma_{t_{50}})^2 + (I_{50,B} \sigma_{\alpha})^2}$$
 with timing uncertainty $\sigma_{t_{50}} \approx \frac{\sigma_{C,\text{noise}}}{|C_1 - C_2| \cdot \max(S_{50},\, 0.01)} + 0.15\,\tau_s$ and $\sigma_{\alpha} = 0.04$ (with Node-C auto-cal) or `0.08` (default prior).
 
-#### Step 4 — Secondary Estimator (Taylor Turbulent Dispersion Slope)
-With hydraulic radius $a = D_h / 2$, friction factor $f$ (default `0.045` rock drift, `0.020` smooth duct), and Taylor dispersion $D_x(u_2) = 10.1 \, a \, (\hat{\alpha}_v |u_2|) \sqrt{f/8}$:
-$$\hat{d}_{\text{disp}} = \frac{(\hat{\alpha}_v |u_2|)^3}{4\pi \, D_x(u_2) \, S_{50}^2}, \qquad \sigma_{\text{disp}} = \max\!\left(0.25\,L_{AB},\; 2\,\hat{d}_{\text{disp}}\sqrt{\left(\frac{\sigma_{S_{50}}}{S_{50}}\right)^2 + (0.25)^2}\right)$$
+#### Step 4 — Secondary Estimator (Calibrated Rough-Conduit Taylor Dispersion Slope)
+With hydraulic radius $a = D_h / 2$, Darcy friction factor $f_D$ (note Fanning $f_F = f_D/4 = 2k/\rho$; defaults: **`0.065`** rough/supported rock drift per `Niubó 2025` / `Pastore 2024` `[0.050–0.100]`, **`0.028`** smooth `Ø150 mm` bench PVC `[0.024–0.035]`), and empirically calibrated longitudinal dispersion $D_x(u_2) = \kappa_D \cdot 10.1 \, a \, (\hat{\alpha}_v |u_2|) \sqrt{f_D/8}$ (roughness/cavity factor **$\kappa_D = 1.0$** smooth PVC bench vs **`2.0–3.5`** regular rough rock tunnel `[Pastore 2024, T3]`, updated dynamically via Node $C$ per `[Wang 2025, T9]`):
+$$\hat{d}_{\text{disp}} = \frac{(\hat{\alpha}_v |u_2|)^3}{4\pi \, D_x(u_2) \, S_{50}^2}, \qquad \sigma_{\text{disp}} = \max\!\left(0.25\,L_{AB},\; 2\,\hat{d}_{\text{disp}}\sqrt{\left(\frac{\sigma_{S_{50}}}{S_{50}}\right)^2 + (0.25)^2} + \sigma_{M,\text{mix}}\right)$$
+where $\sigma_{M,\text{mix}}$ inflates uncertainty when $L_{AB} < L_{\text{mix}}$ (`L_mix / D_h = 71–84` mine, `102` smooth duct `[Xu 2025, p. 11–18]`). On the RPi 4 (`pinpoint_solver.py`), `(I_50, S_50, c1, c2)` are inverted against the **1D Finite-Volume ADE forward model** to remove moderate-Péclet right-skew bias ($t_{50} < t_{\text{adv}}$ by $O(D_x/u_2^2)$ `[D2]`), incorporating explicit forward-model variance $\sigma_M^2$.
 
-#### Step 5 — Quality Gate & Inverse-Variance MAP Fusion
-1. **Mass-Balance Plausibility Gate:** Define dilution ratio $\rho_C = \frac{C_2 - C_{\text{bg}}}{C_1 - C_{\text{bg}}}$ and speed ratio $\rho_u = \frac{|u_1|}{|u_2|}$.
-   - Require $C_1 - C_2 \ge 3\,\sigma_{C,\text{noise}}$ and $0.25\,\rho_u \le \rho_C \le 1.45\,\rho_u$.
-   - *Near-Node $B$ Extreme Check:* If $I_{50,B} < 0.08\,L_{AB}$ and $\rho_C < 0.45\,\rho_u$ (3D unmixed plume blown past sensor), clamp near Node $B$ ($\hat{d}_B \approx \hat{d}_{\text{adv}}$).
-   - If gate **fails** (e.g., transient puff vanished before fan step, or leak rate $Q(t)$ doubled mid-step): mark Stage B `LOW_CONFIDENCE`, retain Stage A `[Node A, Node B]` bracket, and optionally schedule one confirmation step $u_2 \to u_1$ after dilution safety allows.
+#### Step 5 — Five-Gate Quality Check & Inverse-Variance MAP Fusion
+1. **Five Quantitative Pre-Inversion Gates (`D2`, `D3`, `D7`):**
+   - **G1 — Step-Amplitude SNR Gate:** $\text{SNR}_{\text{step}} = \frac{C_1 - C_2}{\sigma_{C,\text{noise}}\sqrt{2/N_{\text{win}}}} \ge 4.0$ (hard floor $> 1.0$ `[Hutchinson 2017, p. 6]`).
+   - **G2 — Mass-Balance Steady-Leak Gate:** Check $R_Q = \frac{|u_2|(C_2 - C_{\text{bg}})}{|u_1|(C_1 - C_{\text{bg}})}$ and speed ratio $\rho_u = |u_1|/|u_2|$; require **`|R_Q - 1| <= 0.25`** (`0.75 * ρ_u <= ρ_C <= 1.25 * ρ_u`). Flags transient puffs or mid-step $Q(t)$ surges cleanly.
+   - **G3 — Advective–Dispersive Consistency & Péclet Gate:** Require $z_{\text{diff}} = \frac{|\hat{d}_{\text{adv}} - \hat{d}_{\text{disp}}|}{\sqrt{\sigma_{\text{adv}}^2 + \sigma_{\text{disp}}^2 + \sigma_M^2}} \le 2.5$ and $\widehat{\text{Pe}} = \frac{\bar{u}_2 \hat{d}_{\text{adv}}}{D_x} \ge 2.0$.
+   - **G4 — Monotonicity & Null-Upstream Gate:** Confirm upwind `Node A` remains at baseline ($C_A$ un-tripped) and $\hat{C}(t)$ drops monotonically without deconvolution ringing.
+   - **G5 — Velocity-Floor & Contrast Gate:** Require $u_1 \ge u_{\min}$ (`0.55 m/s` on `Ø150 mm` bench rig so $Re > 4,500$ per `[Bowling 2011, T5.1]`; `0.7 m/s` bare Pitot / `0.5 m/s` thermal in drifts per `[Rahbar 2019, p. 17]` & `[W6_009]`) and $u_2 / u_1 \ge 1.4$.
+   - *Near-Node $B$ Extreme Check:* If $I_{50,B} < 0.08\,L_{AB}$ and $\rho_C < 0.45\,\rho_u$ (pre-asymptotic unmixed plume $< L_{\text{mix}}$), clamp near Node $B$ with widened confidence interval. If **any gate fails**, mark Stage B `LOW_CONFIDENCE`, retain Stage A `[Node A, Node B]` bracket without hallucinating a point coordinate.
 2. **MAP Fusion (Distance $\hat{x}_s$ Downwind from Upwind Node $A$):**
    $$w_{\text{adv}} = \frac{1}{\sigma_{\text{adv}}^2}, \quad w_{\text{disp}} = \frac{1}{\sigma_{\text{disp}}^2}, \qquad \hat{d}_B = \operatorname{clip}_{[0,\, L_{AB}]}\!\left(\frac{w_{\text{adv}}\hat{d}_{\text{adv}} + w_{\text{disp}}\hat{d}_{\text{disp}}}{w_{\text{adv}} + w_{\text{disp}}}\right)$$
    $$\boxed{\hat{x}_s = L_{AB} - \hat{d}_B} \qquad \text{with } 1\sigma \text{ uncertainty } \sigma_x = \frac{1}{\sqrt{w_{\text{adv}} + w_{\text{disp}}}} + \frac{|\hat{d}_{\text{adv}} - \hat{d}_{\text{disp}}|}{4}$$
@@ -211,10 +217,11 @@ $$\hat{d}_{\text{disp}} = \frac{(\hat{\alpha}_v |u_2|)^3}{4\pi \, D_x(u_2) \, S_
 1. **Digital Clone Numerical Verification (Software Gate):**
    - Sweep 100 virtual leaks across $x_s / L \in [0.05, 0.95]$, leak rates $Q$ spanning `10×`, fan spin-up constants $\tau_{\text{fan}} \in [1, 10]\text{ s}$, sensor lags $\tau_s \in [2, 10]\text{ s}$, and `30%` BLE packet drop + `5 s` jitter.
    - **Pass Target:** `100%` Stage A segment-bracket accuracy; median Stage B absolute error $|\hat{x}_s - x_s| \le 0.12\,L$.
-2. **Physical Benchtop Tunnel Rig (Stage 3 Hardware Gate, ~₹2,500–4,000):**
-   - `3.0–4.0 m` × `Ø150 mm` PVC/acrylic duct, `12 V` PWM axial fan (`u1 = 0.4 m/s → u2 = 1.2 m/s`), `3` ESP32-C3 nodes (`x = 0.0, 1.8, 3.6 m`), syringe/needle-valve test gas ports every `0.30 m` (`x_s = 0.3, 0.9, 1.5 m`).
+2. **Physical Benchtop Tunnel Rig (Stage 3 Hardware Gate, `Re`-Scaled Dynamic Similarity):**
+   - `3.6 m` × `Ø150 mm` clear PVC/acrylic duct, **`3:1` 3D-printed Venturi flow conditioners** (`Ø150→Ø86.6 mm`, `9×` Pitot $\Delta P$ boost for `SDP810-125Pa`), short upstream turbulent mixing baffle (`Re > 4,500` per `[Bowling 2011 / Jong 2013]`), `12 V` PWM axial fan (**`u1 ≥ 0.55 m/s` [`Re ≥ 5,500`] → `u2 = 2.0–2.5 m/s` [`Re ≥ 2×10^4`]**), `3` ESP32-C3 nodes (`x = 0.0, 1.8, 3.6 m`), syringe/needle-valve test gas ports every `0.30 m` (`x_s = 0.3, 0.9, 1.5 m`).
    - **Pass Target:** `< 5 s` Stage A buzzer + UI bracket; `< 45 s` Stage B pinpoint within **`±0.25 m`** (`~14%` of `1.8 m` span).
 
 ## Cross-Links
+- Empirical Literature Synthesis & Baseline Audit: [[04-Research/Deep-Research-Empirical-Synthesis-And-Audit]]
 - Digital Clone UI & Physics Simulator Specification: [[01-Architecture/Mine-Digital-Clone-And-Simulator-Spec]]
 - Theoretical & Case-Study Foundation: [[04-Research/First-Principles-Deep-Whys]] · [[04-Research/Literature-Review-Gas-Leak-Localization]] · [[04-Research/Indian-Gas-And-Mine-Accident-Case-Studies]]

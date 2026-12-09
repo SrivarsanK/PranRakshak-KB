@@ -6,7 +6,7 @@ sectionId: "SEC-05"
 status: active
 date: "2026-12-08"
 topic: "Peer-Reviewed Literature & Physics of Active-Airflow BLE Gas-Leak Localization"
-updatedAt: "2026-12-08T21:20:00+05:30"
+updatedAt: "2026-12-09T16:25:00+05:30"
 tags:
   - research
   - literature-review
@@ -19,7 +19,7 @@ tags:
 ---
 
 > [!info] Navigation · **PranRakshak Knowledge Hub**
-> [[INDEX|🏠 Home]] · [[04-Research/_MOC|← Back to 04 Research]] · [[04-Research/Audience-Feasibility-And-Gap-Analysis|Audience & Feasibility →]]
+> [[INDEX|🏠 Home]] · [[04-Research/_MOC|← Back to 04 Research]] · [[04-Research/Deep-Research-Empirical-Synthesis-And-Audit|📊 Full Empirical Synthesis (57 PDFs + 184 Web) →]] · [[04-Research/Audience-Feasibility-And-Gap-Analysis|Audience & Feasibility →]]
 
 # Literature Review: Physics, Inverse Localization & BLE Underground Networks
 
@@ -35,12 +35,17 @@ This note synthesizes the peer-reviewed fluid mechanics, inverse source-term est
 - **NIOSH (2010).** *Guidelines for the Control and Monitoring of Methane Gas on Continuous Mining Operations*, DHHS (NIOSH) Pub. No. 2010-141.
 - **Pritchard, C., & Shriwas, M. (2020).** *"Ventilation monitoring and control in mines."* *Mining, Metallurgy & Exploration*, 37(4), 1015–1021.
 
+- **Xu, F., Liu, J., Wang, D., & Liu, X. (2025).** *"Diffusion principles of $\text{SF}_6$ tracer gas: constraints on $\text{SF}_6$ mixing distance in mine tunnels."* *Scientific Reports* (`B1_Xu_2025_SF6_Tracer_Diffusion.pdf`) — proves uniform mixing (`≥ 0.9`) requires $L_{\text{mix}} / D_h = 71\text{–}84$ in rough tunnels and `101.7` in smooth ducts.
+- **Pastore, C. et al. (2024).** *"Dispersion of artificial tracers in ventilated caves."* *Int. J. Speleology* (`B1_Pastore_2024_Tracer_Dispersion.pdf`) — proves regular rock tunnel dispersion exceeds smooth Taylor by $\kappa_D = 1.6\text{–}3.5\times$ (`12–33×` in branched cavities).
+- **Niubó, M. et al. (2025).** *"Assessing mine ventilation optimization and friction factor determination for underground mines."* (`B1_Niubo_2025.pdf`) — provides empirical Fanning/Darcy/Atkinson friction tables across hard-rock, coal, and TBM drifts.
+- **Novella-Rodríguez, D. F., Witrant, E., & Commault, C. (2022) & Bowling, M. / Jong, E. (2011/2013).** Small-scale mine ventilation transient ODEs and physical lab PVC duct tracer scaling (`Re > 4,500` turbulent mixing threshold; `B5` bucket).
+
 ### Physical Insights for PRAN RAKSHAK
-1. **1D Cross-Sectionally Averaged Transport:** Downwind of the initial turbulent mixing zone ($L_{\text{mix}} \approx 10\text{–}30\,D_h$, where $D_h = 4A/P$ is hydraulic diameter), gas transport in a mine roadway of area $A$ and time-varying mean airspeed $u(t)$ follows the **1D Advection–Dispersion Equation (ADE)**:
+1. **1D Cross-Sectionally Averaged Transport & Roughness Scaling ($\kappa_D$):** Downwind of the transverse mixing zone ($L_{\text{mix}} / D_h \approx 71\text{–}84$ rough tunnels, `~102` smooth ducts per `Xu [2025]`), gas transport in a mine roadway of area $A$ and time-varying mean airspeed $u(t)$ follows the **1D Advection–Dispersion Equation (ADE)**:
    $$\frac{\partial C}{\partial t} + u(t)\frac{\partial C}{\partial x} = D_x(u)\frac{\partial^2 C}{\partial x^2} + \frac{Q}{A}\delta(x - x_s)$$
-   where $Q$ is the volumetric leak rate ($\text{m}^3/\text{s}$) at coordinate $x_s \in (0, L)$ between Node $A$ ($x=0$) and Node $B$ ($x=L$), and **Taylor turbulent longitudinal dispersion** scales as:
-   $$D_x \approx 10.1 \, a \, u_*$$
-   with equivalent radius $a$ and friction velocity $u_* = u\sqrt{f/8}$ (Darcy friction factor $f \approx 0.02\text{–}0.08$ in rough rock roadways, higher in supported/ribbed drifts).
+   where $Q$ is the volumetric leak rate ($\text{m}^3/\text{s}$) at coordinate $x_s \in (0, L)$ between Node $A$ ($x=0$) and Node $B$ ($x=L$), and calibrated longitudinal dispersion scales as:
+   $$D_x \approx \kappa_D \cdot 10.1 \, a \, u_*$$
+   with equivalent radius $a$, friction velocity $u_* = u\sqrt{f_D/8}$ (Darcy friction factor **`f_D = 0.050–0.100`** in rough/supported rock roadways vs `0.024–0.035` in `Ø150 mm` PVC), and empirical roughness enhancement factor **$\kappa_D \approx 1.6\text{–}3.5$** (`Pastore 2024`; `1.0` in smooth PVC ducts). *(Full quantitative tables in [[04-Research/Deep-Research-Empirical-Synthesis-And-Audit]] and [[04-Research/extractions/D1-Dispersion-Friction-And-Mixing]].)*
 2. **Buoyant Methane Roof Layering (`Bakke & Leach`):** Methane ($\rho/\rho_{\text{air}} \approx 0.55$) rises and stratifies along the tunnel crown when the dimensionless **Layering Number** drops below critical threshold ($L_N < 5$):
    $$L_N = \frac{u}{\sqrt[3]{g \, (\Delta\rho/\rho) \, (Q / W)}}$$
    where $W$ is gallery width. **Design Consequence:**
@@ -52,10 +57,12 @@ This note synthesizes the peer-reviewed fluid mechanics, inverse source-term est
 ## 2. Inverse Gas Source Localization (Source Term Estimation — STE)
 
 ### Key Literature
-- **Hutchinson, M., Oh, H., & Chen, W.-H. (2017).** *"A review of source term estimation methods for atmospheric dispersion events using static or mobile sensors."* *Information Fusion*, 36, 130–148.
-- **Xu, T., & Gómez-Hernández, J. J.** (*Water Resources Research* / *Journal of Contaminant Hydrology*): Ensemble Kalman Filter (EnKF) & Bayesian data assimilation for joint source location $(x_s)$ and release-rate $(Q)$ estimation in advective-dispersive conduits.
-- **MDPI (2026).** *"Air-Dispersion-Model-Based Identification and Sparse Regression Inversion of Radon Sources in Uranium-Mine Roadways."* Couples OpenFOAM forward ADE simulations with LASSO, Elastic Net, and Non-Negative Least Squares (NNLS) sparse recovery across tunnel roadways.
-- **PDE-Constrained Active Source Identification (ASI) & POD/PINN Surrogates:** Framing ADE source localization via Proper Orthogonal Decomposition (POD) or physics-guided surrogates to invert sparse sensor time series.
+- **Xie, Z., Tang, J., Li, R. et al. (2026).** *"A Review of Source-Term Estimation for Continuous Methane Monitoring."* *ACS Omega* (`B2_Xie_2026_Methane_STE_Review.pdf`) — documents static `-40%` to `+90%` $Q$ errors, near-weak vs far-strong non-identifiability, and MOX drift limits.
+- **Hutchinson, M., Oh, H., & Chen, W.-H. (2017).** *"A review of source term estimation methods for atmospheric dispersion events using static or mobile sensors."* *Information Fusion*, 36, 130–148 (`B2_Hutchinson_2017_STE_Review.pdf`).
+- **Liu, J. et al. (2022).** *"Efficient Graphical Algorithm of Sensor Distribution and Air Volume Reconstruction for a Smart Mine Ventilation Network."* (`B2_Liu_2022_Efficient_Graphical_Algorithm_.pdf`) — proves topological $n - m + k - 1$ cotree flow sensor rule.
+- **Wang et al. / MDPI (2026).** *"Air-Dispersion-Model-Based Identification and Sparse Regression Inversion of Radon Sources in Uranium-Mine Roadways."* (`B2_Mine_Roadway_Inversion_2026.pdf`).
+- **Zhang, M. & Li, Z. (2025).** *"Simulation of Gas Migration in Mines During Reversal Ventilation: A Case Study."* *Fire* (`CS_Reversal_Vent_Gas_2025.pdf`) — proves fan reversal produces `1.22–1.51×` gas exposure across working faces.
+- **PDE-Constrained Active Source Identification (ASI) & 1D FVM Forward Matching:** Using the ESP32-C3 $I_{50}$ flush integral alongside $(S_{50}, C_1, C_2)$ inside a 5-gate 1D FVM MAP solver avoids both static non-identifiability and low-Péclet $t_{50}$ skewness bias (`D2` dossier).
 
 ### Mathematical Proof: Why Static Sensors Fail Without Active Airflow Perturbation
 Under steady unidirectional ventilation $u = u_1$ and full cross-sectional mixing downstream of a continuous leak $Q$:
@@ -108,15 +115,14 @@ Indian mining VoD literature confirms that variable-frequency drives (VFDs) on a
 ## 4. Underground `2.4 GHz` BLE Waveguide Physics & TBGMS vs. WSN Comparison
 
 ### Key Radio & WSN Literature
-- **Emslie, A. G., Lagace, R. L., & Strong, P. F. (1975).** *"Theory of the Propagation of UHF Radio Waves in Coal Mine Tunnels."* *IEEE Transactions on Antennas and Propagation*, AP-23(2), 192–205.
-- **Srikanth, B., Kumar, H. (IIT-ISM Dhanbad), & Rao, K. U. M. (IIT Kharagpur) (2019).** *"Secure and QoS Aware Fuzzy Logic Based Routing for Underground Coal Mine Monitoring."*
-- **Sadeghi, S., Soltanmohammadlou, N., & Nasirzadeh, F. (2022).** *"Applications of wireless sensor networks to improve occupational safety and health in underground mines."* *Journal of Safety Research*, 83, 8–25.
-- **Chaulya, S. K., Mishra, P. K., & Sharma, M. (IIT-ISM Dhanbad / CSIR-CIMFR):** Systematic underground WSN reviews and multi-sensor ML/Dempster-Shafer fusion architectures.
+- **Emslie, A. G., Lagace, R. L., & Strong, P. F. (1975) & Jacksha, R. & Zhou, C. (2016).** NIOSH empirical `2450 MHz` measurements (`B4_Jacksha_Zhou_2016_RF_Corner_Loss.pdf`) establish **`27–47 dB` (`VVV`)** vs **`40–58 dB` (`HHH/HHL`)** `90°` corner attenuation, while **Guan et al. (2012)** (`B4_Tunnel_24GHz_Meas_2012.pdf`) measures `0.0695–0.0859 dB/m` far-zone subway waveguide attenuation (`21.4–32.1 dB` vehicle fades).
+- **Vaibhav et al. (2026), Baert et al. (2018), Natgunanathan et al. (2023) & Park & Choi (2021).** Prove `L ≤ 25 m` (`97.8%` vs `45.5%` connectivity at `50 m`), `+4 dBm` TX, `23.65 ms` 1-hop RTT, and `11-byte` unsegmented (`8B` payload) superiority (`B4` bucket).
+- **Ray, S. K., Khan, A. M., Mohalik, N. K., et al. (2022) & Manohar Rao, A. et al. (2015).** CSIR-CIMFR Dhanbad Indian coal explosion synthesis and SCCL Adriyala longwall ventilation field parameters (`D6` dossier).
 
 ### Critical RF Rules for PRAN RAKSHAK BLE Mesh
-1. **Tunnel-as-Waveguide:** Straight stone/coal galleries guide `2.4 GHz` BLE signals effectively over **`30–70 m` line-of-sight**.
-2. **Corner Attenuation Cliff (`25–40 dB`):** `Emslie et al. (1975)` dielectric-waveguide theory proves `2.4 GHz` suffers abrupt `25–40 dB` diffraction loss around `90°` crosscut bends and heavy machinery shadowing. **Rule:** Always mount a BLE Mesh relay node at every `90°` tunnel junction/intersection (`20–40 m` straight spacing).
-3. **11-Byte Unsegmented PDU Discipline:** Slow multi-hop flooded BLE Mesh degrades sharply under segmented large payloads. Computing `(C1, C2, u1, u2, displacement_m, slope_50, flags)` locally on ESP32-C3 and transmitting **one 11-byte unsegmented BLE Mesh PDU** makes timing accuracy 100% immune to multi-hop RF jitter.
+1. **Two-Regime Tunnel Waveguide (`0.07–0.09 dB/m` Far Zone) & `25 m` Overlap Rule:** Straight drifts guide `2.4 GHz` BLE well, **but** shadow fading ($\sigma = 2.75\text{–}4.17\text{ dB}$) and relay outages drop `50 m` spacing to `45.5%` connectivity (`Ripple 2026`); targeting **`L = 15–25 m`** raises connectivity to **`97.8%`**.
+2. **Corner Attenuation Cliff (`27–58 dB`):** `Jacksha & Zhou (2016)` proves **`VVV` vertical polarization cuts `90°` corner loss by `13–20+ dB`** compared to horizontal (`HHH/HHL`). **Rule:** Mount rib antennas vertically (`VVV`) and place a BLE Mesh relay within `< 10–20 m` of every `90°` junction.
+3. **11-Byte Unsegmented PDU Discipline:** Slow multi-hop flooded BLE Mesh degrades sharply under segmented SAR PDUs (`10 s` Incomplete Timer, max `4` retries per `Espressif FAQ §5`). Computing telemetry locally on ESP32-C3 and transmitting **one 11-byte unsegmented BLE Mesh PDU** makes timing accuracy 100% immune to multi-hop RF jitter.
 
 ### Monitoring Architecture Comparison
 
