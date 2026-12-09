@@ -1,0 +1,2023 @@
+{
+  "generated_at": "2026-12-09T14:53:36+05:30",
+  "count": 57,
+  "buckets": {
+    "B1_Dispersion_Friction": 6,
+    "B2_Inverse_Localization": 8,
+    "B3_Methane_VoD_Layering": 5,
+    "B4_BLE_Tunnel_RF": 7,
+    "B5_Lab_Ventilation_Rig": 4,
+    "B6_Sensors_Safety_WSN": 3,
+    "B7_Case_Studies": 24
+  },
+  "papers": [
+    {
+      "file": "B1_Coal_Heading_Vent_2024.pdf",
+      "bucket": "B1_Dispersion_Friction",
+      "bucket_name": "Underground Mine Longitudinal Dispersion & Airway Friction Factors",
+      "title": "Experimental and numerical simulation study on forced ventilation and dust removal of coal mine heading surface",
+      "authors": [],
+      "year": 2024,
+      "venue": "International Journal of Coal Science & Technology",
+      "doi": "10.1007/s40789-024-00667-z",
+      "cites": 0,
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s40789-024-00667-z.pdf",
+      "pages": 17,
+      "size_bytes": 4642015,
+      "chars": 52432,
+      "score": 95,
+      "matched_must": [
+        "ventilation",
+        "mine",
+        "dispersion"
+      ],
+      "matched_domain": [
+        "mine",
+        "coal",
+        "ventilation"
+      ],
+      "matched_quant": [
+        "m/s",
+        "table"
+      ]
+    },
+    {
+      "file": "B1_Niubo_2025.pdf",
+      "bucket": "B1_Dispersion_Friction",
+      "bucket_name": "Underground Mine Longitudinal Dispersion & Airway Friction Factors",
+      "title": "Assessing mine ventilation optimization and friction factor determination for underground mines",
+      "authors": [
+        "Maria Niubó",
+        "José Juan de Felipe",
+        "Marc Bascompta",
+        "Francesc Pérez–Ràfols",
+        "Jordi Vives"
+      ],
+      "year": 2025,
+      "venue": "Arabian Journal of Geosciences",
+      "doi": "10.1007/s12517-025-12205-5",
+      "cites": 11,
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s12517-025-12205-5.pdf",
+      "pages": 11,
+      "size_bytes": 609601,
+      "chars": 58202,
+      "score": 125,
+      "matched_must": [
+        "dispersion",
+        "friction factor",
+        "tracer",
+        "turbulent diffusion",
+        "atkinson",
+        "taylor"
+      ],
+      "matched_domain": [
+        "mine",
+        "airway",
+        "roadway",
+        "tunnel",
+        "ventilation",
+        "drift"
+      ],
+      "matched_quant": [
+        "m/s",
+        "kg/m",
+        "reynolds",
+        "sf6",
+        "table",
+        "coefficient"
+      ]
+    },
+    {
+      "file": "B1_Pastore_2024_Tracer_Dispersion.pdf",
+      "bucket": "B1_Dispersion_Friction",
+      "bucket_name": "Underground Mine Longitudinal Dispersion & Airway Friction Factors",
+      "title": "Dispersion of artificial tracers in ventilated caves",
+      "authors": [
+        "Claudio Pastore",
+        "et al."
+      ],
+      "year": 2024,
+      "venue": "International Journal of Speleology",
+      "doi": "10.5038/1827-806x.53.1.2497",
+      "cites": 0,
+      "source_url": "https://doi.org/10.5038/1827-806x.53.1.2497",
+      "pages": 12,
+      "size_bytes": 1943176,
+      "chars": 55507,
+      "score": 100,
+      "matched_must": [
+        "dispersion",
+        "tracer",
+        "co2"
+      ],
+      "matched_domain": [
+        "mine",
+        "conduit"
+      ],
+      "matched_quant": [
+        "airflow",
+        "velocity"
+      ]
+    },
+    {
+      "file": "B1_Wang_2025_Dynamic_Multi_Path_Airflow_Ana.pdf",
+      "bucket": "B1_Dispersion_Friction",
+      "bucket_name": "Underground Mine Longitudinal Dispersion & Airway Friction Factors",
+      "title": "Dynamic Multi-Path Airflow Analysis and Dispersion Coefficient Correction for Enhanced Air Leakage Detection in Complex Mine Ventilation Systems",
+      "authors": [
+        "Yadong Wang",
+        "Shaobin Jia",
+        "Mingze Guo",
+        "Yan Zhang"
+      ],
+      "year": 2025,
+      "venue": "Processes",
+      "doi": "10.3390/pr13072214",
+      "cites": 2,
+      "source_url": "https://www.mdpi.com/2227-9717/13/7/2214/pdf?version=1752160536",
+      "pages": 21,
+      "size_bytes": 1722097,
+      "chars": 60022,
+      "score": 90,
+      "matched_must": [
+        "dispersion",
+        "tracer",
+        "turbulent diffusion"
+      ],
+      "matched_domain": [
+        "mine",
+        "airway",
+        "roadway",
+        "tunnel",
+        "ventilation"
+      ],
+      "matched_quant": [
+        "m/s",
+        "m2/s",
+        "kg/m",
+        "sf6",
+        "table",
+        "coefficient"
+      ]
+    },
+    {
+      "file": "B1_Widiatmojo_Sasaki_2013.pdf",
+      "bucket": "B1_Dispersion_Friction",
+      "bucket_name": "Underground Mine Longitudinal Dispersion & Airway Friction Factors",
+      "title": "Discrete Tracer Point Method to Evaluate Turbulent Diffusion in Circular Pipe Flow",
+      "authors": [
+        "Arif Widiatmojo",
+        "Kyuro Sasaki",
+        "Nuhindro Priagung Widodo",
+        "Yuichi Sugai"
+      ],
+      "year": 2013,
+      "venue": "Journal of Flow Control Measurement &amp Visualization",
+      "doi": "10.4236/jfcmv.2013.12008",
+      "cites": 11,
+      "source_url": "https://www.scirp.org/journal/PaperDownload.aspx?paperID=34557",
+      "pages": 12,
+      "size_bytes": 1061645,
+      "chars": 41091,
+      "score": 107,
+      "matched_must": [
+        "dispersion",
+        "friction factor",
+        "tracer",
+        "turbulent diffusion",
+        "taylor"
+      ],
+      "matched_domain": [
+        "mine",
+        "airway",
+        "tunnel",
+        "ventilation"
+      ],
+      "matched_quant": [
+        "m/s",
+        "m2/s",
+        "kg/m",
+        "reynolds",
+        "coefficient"
+      ]
+    },
+    {
+      "file": "B1_Xu_2025_SF6_Tracer_Diffusion.pdf",
+      "bucket": "B1_Dispersion_Friction",
+      "bucket_name": "Underground Mine Longitudinal Dispersion & Airway Friction Factors",
+      "title": "Diffusion principles of SF6 tracer gas: constraints on SF6 mixing distance in mine tunnels",
+      "authors": [
+        "Fang Xu",
+        "Jian Liu",
+        "Dong Wang",
+        "Xue Liu"
+      ],
+      "year": 2025,
+      "venue": "Scientific Reports",
+      "doi": "10.1038/s41598-025-86864-x",
+      "cites": 0,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11954950/",
+      "pages": 20,
+      "size_bytes": 3323093,
+      "chars": 77561,
+      "score": 100,
+      "matched_must": [
+        "dispersion",
+        "tracer",
+        "sf6"
+      ],
+      "matched_domain": [
+        "mine",
+        "tunnel"
+      ],
+      "matched_quant": [
+        "mixing distance"
+      ]
+    },
+    {
+      "file": "B2_Gas_Pipeline_Leak_Loc_2012.pdf",
+      "bucket": "B2_Inverse_Localization",
+      "bucket_name": "Gas Leak Source Localization & Inverse Advection-Diffusion (STE)",
+      "title": "Hierarchical Leak Detection and Localization Method in Natural Gas Pipeline Monitoring Sensor Networks",
+      "authors": [],
+      "year": 2012,
+      "venue": "Sensors",
+      "doi": "10.3390/s120100189",
+      "cites": 0,
+      "source_url": "https://www.mdpi.com/1424-8220/12/1/189/pdf",
+      "pages": 26,
+      "size_bytes": 494930,
+      "chars": 61559,
+      "score": 95,
+      "matched_must": [
+        "leak localization"
+      ],
+      "matched_domain": [
+        "gas",
+        "sensor",
+        "pipeline"
+      ],
+      "matched_quant": [
+        "error",
+        "meter"
+      ]
+    },
+    {
+      "file": "B2_Hutchinson_2017_STE_Review.pdf",
+      "bucket": "B2_Inverse_Localization",
+      "bucket_name": "Gas Leak Source Localization & Inverse Advection-Diffusion (STE)",
+      "title": "A review of source term estimation methods for atmospheric dispersion events using static or mobile sensors",
+      "authors": [
+        "Michael Hutchinson",
+        "Hyondong Oh",
+        "Wen-Hua Chen"
+      ],
+      "year": 2017,
+      "venue": "Information Fusion",
+      "doi": "10.1016/j.inffus.2016.11.010",
+      "cites": 0,
+      "source_url": "https://dspace.lboro.ac.uk/2134/23376",
+      "pages": 20,
+      "size_bytes": 1297438,
+      "chars": 149228,
+      "score": 100,
+      "matched_must": [
+        "source term estimation",
+        "dispersion",
+        "bayesian"
+      ],
+      "matched_domain": [
+        "inverse",
+        "sensor"
+      ],
+      "matched_quant": [
+        "localization"
+      ]
+    },
+    {
+      "file": "B2_Liu_2022_Efficient_Graphical_Algorithm_.pdf",
+      "bucket": "B2_Inverse_Localization",
+      "bucket_name": "Gas Leak Source Localization & Inverse Advection-Diffusion (STE)",
+      "title": "Efficient Graphical Algorithm of Sensor Distribution and Air Volume Reconstruction for a Smart Mine Ventilation Network",
+      "authors": [
+        "Yujiao Liu",
+        "Zeyi Liu",
+        "Ke Gao",
+        "Yuhan Huang"
+      ],
+      "year": 2022,
+      "venue": "Sensors",
+      "doi": "10.3390/s22062096",
+      "cites": 34,
+      "source_url": "https://www.mdpi.com/1424-8220/22/6/2096/pdf?version=1646875807",
+      "pages": 17,
+      "size_bytes": 2393081,
+      "chars": 53426,
+      "score": 55,
+      "matched_must": [
+        "inverse"
+      ],
+      "matched_domain": [
+        "gas",
+        "methane",
+        "tunnel",
+        "mine",
+        "sensor"
+      ],
+      "matched_quant": [
+        "error",
+        "meter",
+        "bayesian",
+        "table",
+        "%"
+      ]
+    },
+    {
+      "file": "B2_Mine_Roadway_Inversion_2026.pdf",
+      "bucket": "B2_Inverse_Localization",
+      "bucket_name": "Gas Leak Source Localization & Inverse Advection-Diffusion (STE)",
+      "title": "Air-Dispersion-Model-Based Identification and Sparse Regression Inversion of Radon Sources in Uranium-Mine Roadways",
+      "authors": [],
+      "year": 2026,
+      "venue": "Applied Sciences",
+      "doi": "10.3390/app16178570",
+      "cites": 0,
+      "source_url": "https://www.mdpi.com/2076-3417/16/17/8570/pdf",
+      "pages": 43,
+      "size_bytes": 21416398,
+      "chars": 122530,
+      "score": 95,
+      "matched_must": [
+        "source identification",
+        "inverse",
+        "dispersion"
+      ],
+      "matched_domain": [
+        "mine",
+        "roadway",
+        "ventilation"
+      ],
+      "matched_quant": [
+        "sparse",
+        "error"
+      ]
+    },
+    {
+      "file": "B2_MultiSensor_Gas_STE_2022.pdf",
+      "bucket": "B2_Inverse_Localization",
+      "bucket_name": "Gas Leak Source Localization & Inverse Advection-Diffusion (STE)",
+      "title": "A Novel Multi-Sensor Data-Driven Approach to Source Term Estimation of Hazardous Gas Leakages in the Chemical Industry",
+      "authors": [],
+      "year": 2022,
+      "venue": "Processes",
+      "doi": "10.3390/pr10081633",
+      "cites": 0,
+      "source_url": "https://www.mdpi.com/2227-9717/10/8/1633/pdf",
+      "pages": 19,
+      "size_bytes": 2052072,
+      "chars": 59441,
+      "score": 95,
+      "matched_must": [
+        "source term estimation",
+        "inverse"
+      ],
+      "matched_domain": [
+        "gas",
+        "plume",
+        "sensor"
+      ],
+      "matched_quant": [
+        "error"
+      ]
+    },
+    {
+      "file": "B2_Rahbar_2019.pdf",
+      "bucket": "B2_Inverse_Localization",
+      "bucket_name": "Gas Leak Source Localization & Inverse Advection-Diffusion (STE)",
+      "title": "Design and Performance Evaluation of an Algorithm Based on Source Term Estimation for Odor Source Localization",
+      "authors": [
+        "Faezeh Rahbar",
+        "Ali Marjovi",
+        "Alcherio Martinoli"
+      ],
+      "year": 2019,
+      "venue": "Sensors",
+      "doi": "10.3390/s19030656",
+      "cites": 28,
+      "source_url": "https://www.mdpi.com/1424-8220/19/3/656/pdf",
+      "pages": 21,
+      "size_bytes": 4388802,
+      "chars": 63161,
+      "score": 82,
+      "matched_must": [
+        "source localization",
+        "source term estimation"
+      ],
+      "matched_domain": [
+        "gas",
+        "plume",
+        "advection",
+        "dispersion",
+        "tunnel",
+        "mine",
+        "sensor"
+      ],
+      "matched_quant": [
+        "error",
+        "meter",
+        "bayesian",
+        "table",
+        "%"
+      ]
+    },
+    {
+      "file": "B2_Transformer_Gas_Loc_2024.pdf",
+      "bucket": "B2_Inverse_Localization",
+      "bucket_name": "Gas Leak Source Localization & Inverse Advection-Diffusion (STE)",
+      "title": "Source Localization of the Chemical Gas Dispersion Using Recursive Tracking With Transformer",
+      "authors": [
+        "Jungjae Son",
+        "Minjae Kang",
+        "Byungheon Lee",
+        "Hyunwoo Nam"
+      ],
+      "year": 2024,
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2024.3375884",
+      "cites": 0,
+      "source_url": "https://doi.org/10.1109/access.2024.3375884",
+      "pages": 9,
+      "size_bytes": 1505841,
+      "chars": 37593,
+      "score": 100,
+      "matched_must": [
+        "source localization",
+        "gas",
+        "dispersion"
+      ],
+      "matched_domain": [
+        "sensor",
+        "tracking"
+      ],
+      "matched_quant": [
+        "error"
+      ]
+    },
+    {
+      "file": "B2_Xie_2026_Methane_STE_Review.pdf",
+      "bucket": "B2_Inverse_Localization",
+      "bucket_name": "Gas Leak Source Localization & Inverse Advection-Diffusion (STE)",
+      "title": "A Review of Source-Term Estimation for Continuous Methane Monitoring: From Data Acquisition to Modeling and Estimation",
+      "authors": [
+        "Zhengyi Xie",
+        "Jianfeng Tang",
+        "Rongqiang Li",
+        "Gaoxu Tian",
+        "Rui Ma"
+      ],
+      "year": 2026,
+      "venue": "ACS Omega",
+      "doi": "10.1021/acsomega.5c13215",
+      "cites": 0,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13044682/",
+      "pages": 20,
+      "size_bytes": 11076631,
+      "chars": 113812,
+      "score": 100,
+      "matched_must": [
+        "source-term estimation",
+        "methane",
+        "continuous monitoring"
+      ],
+      "matched_domain": [
+        "inverse",
+        "localization"
+      ],
+      "matched_quant": [
+        "sensor",
+        "error"
+      ]
+    },
+    {
+      "file": "B3_Casota_2026.pdf",
+      "bucket": "B3_Methane_VoD_Layering",
+      "bucket_name": "Methane Roof Layering, Auxiliary Ventilation & Mine VoD Dynamics",
+      "title": "Influence of Airflow Rate and Relative Humidity on the Thermal Efficiency and Energy Consumption of Underground Mine Ventilation Systems",
+      "authors": [
+        "Maria-Isabela CAȘOTĂ (Ghicajanu)",
+        "Dan Codruț Petrilean"
+      ],
+      "year": 2026,
+      "venue": "Revista minelor",
+      "doi": "10.2478/minrv-2026-0056",
+      "cites": 0,
+      "source_url": "https://reference-global.com/download/article/10.2478/minrv-2026-0056.pdf",
+      "pages": 14,
+      "size_bytes": 762367,
+      "chars": 61905,
+      "score": 60,
+      "matched_must": [
+        "ventilation-on-demand",
+        "vod"
+      ],
+      "matched_domain": [
+        "mine",
+        "coal",
+        "roadway",
+        "fan"
+      ],
+      "matched_quant": [
+        "m³/s",
+        "kw",
+        "%",
+        "table"
+      ]
+    },
+    {
+      "file": "B3_Kumar_Maity_2022_India_VOD_Tandsi.pdf",
+      "bucket": "B3_Methane_VoD_Layering",
+      "bucket_name": "Methane Roof Layering, Auxiliary Ventilation & Mine VoD Dynamics",
+      "title": "Energy Savings Through VOD (Ventilation-on-Demand) Analysis in Indian Underground Coal Mine",
+      "authors": [
+        "Manoj Kumar",
+        "Tanmoy Maity",
+        "Mukesh Kumar Kirar"
+      ],
+      "year": 2022,
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2022.3203710",
+      "cites": 0,
+      "source_url": "https://ieeexplore.ieee.org/document/9874751",
+      "pages": 9,
+      "size_bytes": 5138890,
+      "chars": 52825,
+      "score": 100,
+      "matched_must": [
+        "ventilation-on-demand",
+        "vod",
+        "indian coal mine"
+      ],
+      "matched_domain": [
+        "fan",
+        "vfd"
+      ],
+      "matched_quant": [
+        "airflow",
+        "kw"
+      ]
+    },
+    {
+      "file": "B3_Li_2023_Different_Prevention_Effects_o.pdf",
+      "bucket": "B3_Methane_VoD_Layering",
+      "bucket_name": "Methane Roof Layering, Auxiliary Ventilation & Mine VoD Dynamics",
+      "title": "Different Prevention Effects of Ventilation Dilution on Methane Accumulation at High Temperature Zone in Coal Mine Goafs",
+      "authors": [
+        "Lin Li",
+        "Tiantian Liu",
+        "Zhiqiang Li",
+        "Xiangjun Chen"
+      ],
+      "year": 2023,
+      "venue": "Energies",
+      "doi": "10.3390/en16073168",
+      "cites": 14,
+      "source_url": "https://www.mdpi.com/1996-1073/16/7/3168/pdf?version=1680496148",
+      "pages": 18,
+      "size_bytes": 6285223,
+      "chars": 54208,
+      "score": 67,
+      "matched_must": [
+        "methane",
+        "auxiliary ventilation"
+      ],
+      "matched_domain": [
+        "mine",
+        "coal",
+        "tailgate",
+        "longwall",
+        "roadway",
+        "fan"
+      ],
+      "matched_quant": [
+        "m/s",
+        "%",
+        "table"
+      ]
+    },
+    {
+      "file": "B3_Tutak_Brodny_2018.pdf",
+      "bucket": "B3_Methane_VoD_Layering",
+      "bucket_name": "Methane Roof Layering, Auxiliary Ventilation & Mine VoD Dynamics",
+      "title": "Analysis of the Impact of Auxiliary Ventilation Equipment on the Distribution and Concentration of Methane in the Tailgate",
+      "authors": [
+        "Magdalena Tutak",
+        "Jarosław Brodny"
+      ],
+      "year": 2018,
+      "venue": "Energies",
+      "doi": "10.3390/en11113076",
+      "cites": 63,
+      "source_url": "https://www.mdpi.com/1996-1073/11/11/3076/pdf",
+      "pages": 28,
+      "size_bytes": 9809035,
+      "chars": 63501,
+      "score": 94,
+      "matched_must": [
+        "methane",
+        "auxiliary ventilation",
+        "layering"
+      ],
+      "matched_domain": [
+        "mine",
+        "coal",
+        "tailgate",
+        "longwall",
+        "roadway",
+        "gallery",
+        "fan"
+      ],
+      "matched_quant": [
+        "m/s",
+        "m3/s",
+        "%",
+        "table"
+      ]
+    },
+    {
+      "file": "B3_Vallejo_Molina_2024.pdf",
+      "bucket": "B3_Methane_VoD_Layering",
+      "bucket_name": "Methane Roof Layering, Auxiliary Ventilation & Mine VoD Dynamics",
+      "title": "Application of Artificial Intelligence to the Alert of Explosions in Colombian Underground Mines",
+      "authors": [
+        "Luis Fernando Vallejo-Molina",
+        "Astrid Blandón",
+        "Sebastian Lopez",
+        "Jorge Escobar",
+        "Andres Ortiz"
+      ],
+      "year": 2024,
+      "venue": "Mining Metallurgy & Exploration",
+      "doi": "10.1007/s42461-024-01008-z",
+      "cites": 7,
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s42461-024-01008-z.pdf",
+      "pages": 14,
+      "size_bytes": 4544491,
+      "chars": 51635,
+      "score": 76,
+      "matched_must": [
+        "methane",
+        "layering"
+      ],
+      "matched_domain": [
+        "mine",
+        "coal",
+        "longwall",
+        "roadway",
+        "gallery",
+        "fan"
+      ],
+      "matched_quant": [
+        "m/s",
+        "kw",
+        "ppm",
+        "%",
+        "table"
+      ]
+    },
+    {
+      "file": "B4_BLE_Mesh_Eval_2018.pdf",
+      "bucket": "B4_BLE_Tunnel_RF",
+      "bucket_name": "2.4 GHz / BLE / BLE Mesh Underground Mine Propagation & Corner Loss",
+      "title": "The Bluetooth Mesh Standard: An Overview and Experimental Evaluation",
+      "authors": [],
+      "year": 2018,
+      "venue": "Sensors",
+      "doi": "10.3390/s18082409",
+      "cites": 0,
+      "source_url": "https://www.mdpi.com/1424-8220/18/8/2409/pdf",
+      "pages": 24,
+      "size_bytes": 1400770,
+      "chars": 52954,
+      "score": 95,
+      "matched_must": [
+        "bluetooth",
+        "mesh"
+      ],
+      "matched_domain": [
+        "iot",
+        "mesh",
+        "latency"
+      ],
+      "matched_quant": [
+        "ms",
+        "byte",
+        "hop"
+      ]
+    },
+    {
+      "file": "B4_BLE_Underground_Mine_2022.pdf",
+      "bucket": "B4_BLE_Tunnel_RF",
+      "bucket_name": "2.4 GHz / BLE / BLE Mesh Underground Mine Propagation & Corner Loss",
+      "title": "Future Wireless Communication Technology towards 6G IoT: An Application-Based Analysis of IoT in Real-Time Location Monitoring of Employees Inside Underground Mines by Using BLE",
+      "authors": [],
+      "year": 2022,
+      "venue": "Sensors",
+      "doi": "10.3390/s22093438",
+      "cites": 0,
+      "source_url": "https://www.mdpi.com/1424-8220/22/9/3438/pdf",
+      "pages": 30,
+      "size_bytes": 2709793,
+      "chars": 102284,
+      "score": 95,
+      "matched_must": [
+        "ble",
+        "bluetooth",
+        "2.4 ghz"
+      ],
+      "matched_domain": [
+        "mine",
+        "underground"
+      ],
+      "matched_quant": [
+        "rssi",
+        "meter"
+      ]
+    },
+    {
+      "file": "B4_Jacksha_Zhou_2016_RF_Corner_Loss.pdf",
+      "bucket": "B4_BLE_Tunnel_RF",
+      "bucket_name": "2.4 GHz / BLE / BLE Mesh Underground Mine Propagation & Corner Loss",
+      "title": "Measurement of RF propagation around corners in underground mines and tunnels",
+      "authors": [
+        "Ronald Jacksha",
+        "Chenming Zhou"
+      ],
+      "year": 2016,
+      "venue": "Trans. SME (NIOSH)",
+      "doi": "10.19150/trans.7324",
+      "cites": 0,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5472338/",
+      "pages": 22,
+      "size_bytes": 981162,
+      "chars": 25974,
+      "score": 100,
+      "matched_must": [
+        "rf propagation",
+        "90° corner",
+        "2.4 ghz"
+      ],
+      "matched_domain": [
+        "mine",
+        "tunnel"
+      ],
+      "matched_quant": [
+        "attenuation",
+        "db"
+      ]
+    },
+    {
+      "file": "B4_Natgunanathan_2023.pdf",
+      "bucket": "B4_BLE_Tunnel_RF",
+      "bucket_name": "2.4 GHz / BLE / BLE Mesh Underground Mine Propagation & Corner Loss",
+      "title": "Bluetooth Low Energy Mesh: Applications, Considerations and Current State-of-the-Art",
+      "authors": [
+        "Iynkaran Natgunanathan",
+        "Niroshinie Fernando",
+        "Seng W. Loke",
+        "Charitha Weerasuriya"
+      ],
+      "year": 2023,
+      "venue": "Sensors",
+      "doi": "10.3390/s23041826",
+      "cites": 83,
+      "source_url": "https://www.mdpi.com/1424-8220/23/4/1826/pdf",
+      "pages": 25,
+      "size_bytes": 1652528,
+      "chars": 93013,
+      "score": 113,
+      "matched_must": [
+        "bluetooth",
+        "ble",
+        "2.4 ghz",
+        "mesh"
+      ],
+      "matched_domain": [
+        "mine",
+        "tunnel",
+        "underground",
+        "iot",
+        "mesh",
+        "rssi"
+      ],
+      "matched_quant": [
+        "db",
+        "ms",
+        "hop",
+        "pdr",
+        "ttl",
+        "meter",
+        "table"
+      ]
+    },
+    {
+      "file": "B4_Park_Choi_2021.pdf",
+      "bucket": "B4_BLE_Tunnel_RF",
+      "bucket_name": "2.4 GHz / BLE / BLE Mesh Underground Mine Propagation & Corner Loss",
+      "title": "Bluetooth Beacon-Based Mine Production Management Application to Support Ore Haulage Operations in Underground Mines",
+      "authors": [
+        "Sebeom Park",
+        "Yosoon Choi"
+      ],
+      "year": 2021,
+      "venue": "Sustainability",
+      "doi": "10.3390/su13042281",
+      "cites": 25,
+      "source_url": "https://www.mdpi.com/2071-1050/13/4/2281/pdf",
+      "pages": 14,
+      "size_bytes": 7831990,
+      "chars": 38306,
+      "score": 95,
+      "matched_must": [
+        "bluetooth",
+        "ble",
+        "mesh"
+      ],
+      "matched_domain": [
+        "mine",
+        "tunnel",
+        "underground",
+        "iot",
+        "mesh",
+        "attenuation",
+        "rssi"
+      ],
+      "matched_quant": [
+        "db",
+        "dbm",
+        "ms",
+        "hop",
+        "table"
+      ]
+    },
+    {
+      "file": "B4_Ripple_BLE_Mine_2026.pdf",
+      "bucket": "B4_BLE_Tunnel_RF",
+      "bucket_name": "2.4 GHz / BLE / BLE Mesh Underground Mine Propagation & Corner Loss",
+      "title": "Messaging Without Infrastructure in Underground Mines: A Simulation Study of Bluetooth Low Energy Mesh Messaging",
+      "authors": [
+        "Vaibhav",
+        "Abhinav",
+        "Meghana",
+        "Ajitesh"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24391823",
+      "cites": 0,
+      "source_url": "https://zenodo.org/records/24391824/files/Ripple_paper.pdf",
+      "pages": 21,
+      "size_bytes": 416599,
+      "chars": 81172,
+      "score": 137,
+      "matched_must": [
+        "bluetooth",
+        "ble",
+        "2.4 ghz",
+        "mesh",
+        "waveguide",
+        "corner"
+      ],
+      "matched_domain": [
+        "mine",
+        "tunnel",
+        "underground",
+        "mesh",
+        "attenuation",
+        "corner"
+      ],
+      "matched_quant": [
+        "db",
+        "ms",
+        "byte",
+        "hop",
+        "ttl",
+        "meter",
+        "table"
+      ]
+    },
+    {
+      "file": "B4_Tunnel_24GHz_Meas_2012.pdf",
+      "bucket": "B4_BLE_Tunnel_RF",
+      "bucket_name": "2.4 GHz / BLE / BLE Mesh Underground Mine Propagation & Corner Loss",
+      "title": "Measurement of Distributed Antenna Systems at 2.4 GHz in a Realistic Subway Tunnel Environment",
+      "authors": [
+        "Ke Guan",
+        "Zhangdui Zhong",
+        "José I. Alonso",
+        "Cesar Briso-Rodríguez"
+      ],
+      "year": 2012,
+      "venue": "IEEE Transactions on Vehicular Technology",
+      "doi": "10.1109/tvt.2011.2178623",
+      "cites": 0,
+      "source_url": "https://doi.org/10.1109/tvt.2011.2178623",
+      "pages": 4,
+      "size_bytes": 663643,
+      "chars": 19835,
+      "score": 100,
+      "matched_must": [
+        "2.4 ghz",
+        "tunnel",
+        "path loss"
+      ],
+      "matched_domain": [
+        "fading",
+        "attenuation"
+      ],
+      "matched_quant": [
+        "db"
+      ]
+    },
+    {
+      "file": "B5_Bowling_2011.pdf",
+      "bucket": "B5_Lab_Ventilation_Rig",
+      "bucket_name": "Small-Scale Mine Ventilation Network Modeling & Experimental Lab Rigs",
+      "title": "Design of an Experimental Mine Simulator for the Development of a Procedure for Utilization Multiple Tracer Gases in Underground Mines",
+      "authors": [],
+      "year": 2011,
+      "venue": "Curated Seed",
+      "doi": "vtech:2011_bowling",
+      "cites": 0,
+      "source_url": "https://vtechworks.lib.vt.edu/bitstreams/263da4bb-d205-432c-91d9-c9efca3e5ada/download",
+      "pages": 192,
+      "size_bytes": 2429343,
+      "chars": 99423,
+      "score": 109,
+      "matched_must": [
+        "ventilation network",
+        "mine simulator",
+        "small-scale",
+        "fan",
+        "duct",
+        "airflow"
+      ],
+      "matched_domain": [
+        "mine",
+        "ventilation",
+        "laboratory",
+        "experimental"
+      ],
+      "matched_quant": [
+        "pa",
+        "m3/s",
+        "pressure",
+        "table",
+        "figure"
+      ]
+    },
+    {
+      "file": "B5_Novella_Rodriguez_2022.pdf",
+      "bucket": "B5_Lab_Ventilation_Rig",
+      "bucket_name": "Small-Scale Mine Ventilation Network Modeling & Experimental Lab Rigs",
+      "title": "Physical Modeling and Structural Properties of Small-Scale Mine Ventilation Networks",
+      "authors": [
+        "David Fernando Novella Rodríguez",
+        "Emmanuel Witrant",
+        "Christian Commault"
+      ],
+      "year": 2022,
+      "venue": "Mathematics",
+      "doi": "10.3390/math10081253",
+      "cites": 4,
+      "source_url": "https://www.mdpi.com/2227-7390/10/8/1253/pdf",
+      "pages": 18,
+      "size_bytes": 3889517,
+      "chars": 55002,
+      "score": 124,
+      "matched_must": [
+        "ventilation network",
+        "small-scale",
+        "fan",
+        "duct",
+        "airflow"
+      ],
+      "matched_domain": [
+        "mine",
+        "ventilation",
+        "tunnel",
+        "experimental",
+        "transient"
+      ],
+      "matched_quant": [
+        "pa",
+        "m3/s",
+        "resistance",
+        "inertance",
+        "pressure",
+        "table",
+        "figure"
+      ]
+    },
+    {
+      "file": "B5_Radoi_2025_Lupeni_Vent_Network.pdf",
+      "bucket": "B5_Lab_Ventilation_Rig",
+      "bucket_name": "Small-Scale Mine Ventilation Network Modeling & Experimental Lab Rigs",
+      "title": "Updated analysis of the complex ventilation network of the Lupeni Mine",
+      "authors": [
+        "Florin Rădoi",
+        "Corneliu Boantă",
+        "Androo Paul Gherghelaș",
+        "Daniel Cosmin Vitan",
+        "Ovidiu-Bogdan Tomuș"
+      ],
+      "year": 2025,
+      "venue": "MATEC Web of Conferences",
+      "doi": "10.1051/matecconf/202541800060",
+      "cites": 0,
+      "source_url": "https://doi.org/10.1051/matecconf/202541800060",
+      "pages": 8,
+      "size_bytes": 726420,
+      "chars": 18560,
+      "score": 100,
+      "matched_must": [
+        "ventilation network",
+        "coal",
+        "mine"
+      ],
+      "matched_domain": [
+        "airflow",
+        "resistance"
+      ],
+      "matched_quant": [
+        "fan"
+      ]
+    },
+    {
+      "file": "B5_Vent_Model_Cal_2018.pdf",
+      "bucket": "B5_Lab_Ventilation_Rig",
+      "bucket_name": "Small-Scale Mine Ventilation Network Modeling & Experimental Lab Rigs",
+      "title": "Calibration of Mine Ventilation Network Models Using the Non-Linear Optimization Algorithm",
+      "authors": [],
+      "year": 2018,
+      "venue": "Energies",
+      "doi": "10.3390/en11010031",
+      "cites": 0,
+      "source_url": "https://www.mdpi.com/1996-1073/11/1/31/pdf",
+      "pages": 9,
+      "size_bytes": 1939708,
+      "chars": 26026,
+      "score": 95,
+      "matched_must": [
+        "ventilation network",
+        "airflow"
+      ],
+      "matched_domain": [
+        "mine",
+        "ventilation",
+        "airway"
+      ],
+      "matched_quant": [
+        "pa",
+        "m3/s",
+        "resistance"
+      ]
+    },
+    {
+      "file": "B6_Basu_2019_Fire_monitoring_in_coal_mines_.pdf",
+      "bucket": "B6_Sensors_Safety_WSN",
+      "bucket_name": "Underground Mine Gas WSNs, Sensor Lag/Calibration & Safety Monitoring",
+      "title": "Fire monitoring in coal mines using wireless underground sensor network and interval type-2 fuzzy logic controller",
+      "authors": [
+        "Sweta Basu",
+        "Sutapa Pramanik",
+        "Sanghamitra Dey",
+        "Gautam Panigrahi"
+      ],
+      "year": 2019,
+      "venue": "International Journal of Coal Science & Technology",
+      "doi": "10.1007/s40789-019-0244-7",
+      "cites": 50,
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s40789-019-0244-7.pdf",
+      "pages": 12,
+      "size_bytes": 2934676,
+      "chars": 36686,
+      "score": 73,
+      "matched_must": [
+        "wireless sensor network",
+        "methane",
+        "carbon monoxide"
+      ],
+      "matched_domain": [
+        "mine",
+        "underground",
+        "coal",
+        "safety",
+        "monitoring"
+      ],
+      "matched_quant": [
+        "ma",
+        "accuracy",
+        "response",
+        "table"
+      ]
+    },
+    {
+      "file": "B6_Palacin_2019.pdf",
+      "bucket": "B6_Sensors_Safety_WSN",
+      "bucket_name": "Underground Mine Gas WSNs, Sensor Lag/Calibration & Safety Monitoring",
+      "title": "Application of an Array of Metal-Oxide Semiconductor Gas Sensors in an Assistant Personal Robot for Early Gas Leak Detection",
+      "authors": [
+        "Jordi Palacín",
+        "David Martínez",
+        "Eduard Clotet",
+        "Tomàs Pallejà",
+        "Javier Burgués"
+      ],
+      "year": 2019,
+      "venue": "Sensors",
+      "doi": "10.3390/s19091957",
+      "cites": 85,
+      "source_url": "https://www.mdpi.com/1424-8220/19/9/1957/pdf",
+      "pages": 16,
+      "size_bytes": 15934003,
+      "chars": 45666,
+      "score": 88,
+      "matched_must": [
+        "gas sensor",
+        "methane",
+        "response time"
+      ],
+      "matched_domain": [
+        "mine",
+        "safety",
+        "monitoring",
+        "calibration",
+        "drift"
+      ],
+      "matched_quant": [
+        "ppm",
+        "mw",
+        "ma",
+        "volt",
+        "accuracy",
+        "response",
+        "table"
+      ]
+    },
+    {
+      "file": "B6_Stoicuta_2023.pdf",
+      "bucket": "B6_Sensors_Safety_WSN",
+      "bucket_name": "Underground Mine Gas WSNs, Sensor Lag/Calibration & Safety Monitoring",
+      "title": "Application of Optical Communication for an Enhanced Health and Safety System in Underground Mine",
+      "authors": [
+        "Olimpiu Stoicuța",
+        "Simona Mirela Riurean",
+        "Sorin Burian",
+        "Monica Leba",
+        "Andreea Cristina Ionica"
+      ],
+      "year": 2023,
+      "venue": "Sensors",
+      "doi": "10.3390/s23020692",
+      "cites": 25,
+      "source_url": "https://www.mdpi.com/1424-8220/23/2/692/pdf",
+      "pages": 39,
+      "size_bytes": 10630223,
+      "chars": 123082,
+      "score": 113,
+      "matched_must": [
+        "gas sensor",
+        "wireless sensor network",
+        "methane",
+        "response time",
+        "electrochemical"
+      ],
+      "matched_domain": [
+        "mine",
+        "underground",
+        "coal",
+        "safety",
+        "monitoring",
+        "calibration"
+      ],
+      "matched_quant": [
+        "ppm",
+        "mw",
+        "ma",
+        "volt",
+        "accuracy",
+        "response",
+        "table"
+      ]
+    },
+    {
+      "file": "CS_Ammonia_Refrig_Accidents_2022.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Study on the Regularity of Ammonia-Related Refrigeration Accidents in China from 2010 to 2020",
+      "authors": [
+        "Cong Luo",
+        "Yunsheng Zhao",
+        "Ke Xu"
+      ],
+      "year": 2022,
+      "venue": "International Journal of Environmental Research and Public Health",
+      "doi": "10.3390/ijerph19148230",
+      "cites": 22,
+      "source_url": "https://www.mdpi.com/1660-4601/19/14/8230/pdf",
+      "pages": 17,
+      "size_bytes": 4687578,
+      "chars": 50072,
+      "score": 110,
+      "matched_must": [
+        "case study",
+        "mine",
+        "explosion",
+        "ammonia"
+      ],
+      "matched_domain": [
+        "fire",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_China_Coal_Explosion_Factors_2022.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Analysis of the Interaction Mechanism of the Risk Factors of Gas Explosions in Chinese Underground Coal Mines",
+      "authors": [
+        "Jinjia Zhang",
+        "Yiping Zeng",
+        "Genserik Reniers",
+        "Jie Liu"
+      ],
+      "year": 2022,
+      "venue": "International Journal of Environmental Research and Public Health",
+      "doi": "10.3390/ijerph19021002",
+      "cites": 25,
+      "source_url": "https://www.mdpi.com/1660-4601/19/2/1002/pdf",
+      "pages": 18,
+      "size_bytes": 1440522,
+      "chars": 58790,
+      "score": 120,
+      "matched_must": [
+        "case study",
+        "mine",
+        "explosion",
+        "ventilation",
+        "methane"
+      ],
+      "matched_domain": [
+        "spontaneous combustion",
+        "india",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_Coal_Mine_Digital_Twin_2023.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Research on coal mine safety management based on digital twin",
+      "authors": [
+        "Jiaqi Wang",
+        "Yanli Huang",
+        "Wenrui Zhai",
+        "Junmeng Li",
+        "Shenyang Ouyang"
+      ],
+      "year": 2023,
+      "venue": "Heliyon",
+      "doi": "10.1016/j.heliyon.2023.e13608",
+      "cites": 47,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9988487/",
+      "pages": 12,
+      "size_bytes": 4311510,
+      "chars": 52878,
+      "score": 130,
+      "matched_must": [
+        "case study",
+        "mine",
+        "explosion",
+        "ventilation",
+        "methane",
+        "digital twin"
+      ],
+      "matched_domain": [
+        "toxic gas",
+        "fire",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_Confined_Space_Toxic_Gas_2023.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Helmet-Mounted Real-Time Toxic Gas Monitoring and Prevention System for Workers in Confined Spaces",
+      "authors": [
+        "Janani Priyanka Perumpally Rajakumar",
+        "Jaeho Choi"
+      ],
+      "year": 2023,
+      "venue": "Sensors",
+      "doi": "10.3390/s23031590",
+      "cites": 49,
+      "source_url": "https://www.mdpi.com/1424-8220/23/3/1590/pdf",
+      "pages": 16,
+      "size_bytes": 6139113,
+      "chars": 47715,
+      "score": 135,
+      "matched_must": [
+        "mine",
+        "explosion",
+        "ventilation",
+        "methane",
+        "ammonia",
+        "wireless sensor"
+      ],
+      "matched_domain": [
+        "carbon monoxide",
+        "toxic gas",
+        "fire",
+        "confined space",
+        "india"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_Deep_Mine_Spont_Comb_2023.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Study on Spontaneous Combustion Characteristics and Early Warning of Coal in a Deep Mine",
+      "authors": [
+        "Caiping Wang",
+        "Yuxin Du",
+        "Yin Deng",
+        "Yu Zhang",
+        "Jun Deng"
+      ],
+      "year": 2023,
+      "venue": "Fire",
+      "doi": "10.3390/fire6100396",
+      "cites": 28,
+      "source_url": "https://www.mdpi.com/2571-6255/6/10/396/pdf",
+      "pages": 18,
+      "size_bytes": 4471503,
+      "chars": 54746,
+      "score": 120,
+      "matched_must": [
+        "case study",
+        "mine",
+        "methane"
+      ],
+      "matched_domain": [
+        "carbon monoxide",
+        "spontaneous combustion",
+        "fire",
+        "india",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_Heading_Fire_Aux_Vent_2025.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "A CFD analysis of equipment fires in an underground development heading for improved auxiliary ventilation",
+      "authors": [
+        "Oluwafemi B. Salami",
+        "Jürgen F. Brune",
+        "Guang Xu"
+      ],
+      "year": 2025,
+      "venue": "Safety in Extreme Environments",
+      "doi": "10.1007/s42797-025-00119-0",
+      "cites": 11,
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s42797-025-00119-0.pdf",
+      "pages": 21,
+      "size_bytes": 2245264,
+      "chars": 66872,
+      "score": 125,
+      "matched_must": [
+        "mine",
+        "explosion",
+        "ventilation",
+        "methane"
+      ],
+      "matched_domain": [
+        "carbon monoxide",
+        "spontaneous combustion",
+        "fire",
+        "confined space",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_IEEE_IoTJ_Mine_Monitoring_2023.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Recent Advancements in IoT Implementation for Environmental, Safety, and Production Monitoring in Underground Mines",
+      "authors": [
+        "Huili Zhang",
+        "Binghao Li",
+        "Mahmoud Karimi",
+        "Serkan Saydam",
+        "Mahbub Hassan"
+      ],
+      "year": 2023,
+      "venue": "IEEE Internet of Things Journal",
+      "doi": "10.1109/jiot.2023.3267828",
+      "cites": 170,
+      "source_url": "https://doi.org/10.1109/jiot.2023.3267828",
+      "pages": 20,
+      "size_bytes": 8698748,
+      "chars": 102555,
+      "score": 130,
+      "matched_must": [
+        "case study",
+        "mine",
+        "ventilation",
+        "methane",
+        "wireless sensor"
+      ],
+      "matched_domain": [
+        "toxic gas",
+        "spontaneous combustion",
+        "fire",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_India_Adriyala_Experience_2016.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Construction and operation of high capacity longwall project - Adriyala experience",
+      "authors": [
+        "Kumar B Ramesh",
+        "S. Chandrasekhar",
+        "Reddy B Veera"
+      ],
+      "year": 2016,
+      "venue": "Conference on Recent Advances in Rock Engineering (RARE)",
+      "doi": "10.2991/rare-16.2016.9",
+      "cites": 0,
+      "source_url": "https://www.atlantis-press.com/article/25864854.pdf",
+      "pages": 8,
+      "size_bytes": 666987,
+      "chars": 36519,
+      "score": 115,
+      "matched_must": [
+        "mine",
+        "ventilation"
+      ],
+      "matched_domain": [
+        "spontaneous combustion",
+        "fire",
+        "india",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_India_Adriyala_Ventilation_2015.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Planning of Ventilation Requirements for Deep Mechanised Long Wall Faces – A Case Study of Adriyala Longwall Project of The Singareni Collieries Company Limited (SCCL)",
+      "authors": [
+        "A. Manohar Rao",
+        "S. V. S. S. Ramalingeswarudu",
+        "G. Venkateswarlu"
+      ],
+      "year": 2015,
+      "venue": "Procedia Earth and Planetary Science",
+      "doi": "10.1016/j.proeps.2015.06.057",
+      "cites": 7,
+      "source_url": "https://doi.org/10.1016/j.proeps.2015.06.057",
+      "pages": 9,
+      "size_bytes": 646717,
+      "chars": 20033,
+      "score": 110,
+      "matched_must": [
+        "case study",
+        "mine",
+        "ventilation"
+      ],
+      "matched_domain": [
+        "india",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_India_Coal_Explosions_Review_2022.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Review of preventive and constructive measures for coal mine explosions: An Indian perspective",
+      "authors": [
+        "Santosh Kumar Ray",
+        "Asfar Mobin Khan",
+        "Niroj Kumar Mohalik",
+        "Debashish Mishra",
+        "Somu Mandal",
+        "Jai Krishna Pandey"
+      ],
+      "year": 2022,
+      "venue": "Int. J. Mining Sci. Technol.",
+      "doi": "10.1016/j.ijmst.2022.02.001",
+      "cites": 98,
+      "source_url": "https://doi.org/10.1016/j.ijmst.2022.02.001",
+      "pages": 15,
+      "size_bytes": 1648090,
+      "chars": 101739,
+      "score": 140,
+      "matched_must": [
+        "case study",
+        "mine",
+        "explosion",
+        "ventilation",
+        "methane"
+      ],
+      "matched_domain": [
+        "carbon monoxide",
+        "toxic gas",
+        "spontaneous combustion",
+        "fire",
+        "india",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_India_Coal_SelfHeating_2014.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Assessment of Self-Heating Susceptibility of Indian Coal Seams – A Neural Network Approach",
+      "authors": [
+        "Durga Charan Panigrahi",
+        "Santosh Kumar Ray"
+      ],
+      "year": 2014,
+      "venue": "Archives of Mining Sciences",
+      "doi": "10.2478/amsc-2014-0073",
+      "cites": 16,
+      "source_url": "https://journals.pan.pl/Content/93734/PDF/10267-Volume59_Issue4-15_paper.pdf",
+      "pages": 16,
+      "size_bytes": 882740,
+      "chars": 41537,
+      "score": 115,
+      "matched_must": [
+        "mine",
+        "ventilation"
+      ],
+      "matched_domain": [
+        "carbon monoxide",
+        "spontaneous combustion",
+        "fire",
+        "india",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_India_Coal_WSN_Safety_2022.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Optimization of Environmental Data to Improve Safety in Coal Mine using Wireless Sensor Network",
+      "authors": [
+        "Syed Jalal Ahmad",
+        "Mohammed Moyed Ahmed",
+        "Ishrath Unissa"
+      ],
+      "year": 2022,
+      "venue": "Indian Journal of Science and Technology",
+      "doi": "10.17485/ijst/v15i19.686",
+      "cites": 8,
+      "source_url": "https://sciresol.s3.us-east-2.amazonaws.com/IJST/Articles/2022/Issue-19/IJST-2022-686.pdf",
+      "pages": 9,
+      "size_bytes": 1192255,
+      "chars": 29164,
+      "score": 120,
+      "matched_must": [
+        "case study",
+        "mine",
+        "explosion",
+        "ventilation",
+        "wireless sensor"
+      ],
+      "matched_domain": [
+        "carbon monoxide",
+        "india",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_MSHA_Upper_Big_Branch_2010.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Report of Investigation — Fatal Underground Mine Explosion, Upper Big Branch Mine-South",
+      "authors": [
+        "Norman G. Page et al. (MSHA)"
+      ],
+      "year": 2011,
+      "venue": "US MSHA Investigation Report",
+      "doi": "msha:ubb_2010",
+      "cites": 0,
+      "source_url": "https://www.msha.gov/sites/default/files/Data_Reports/Fatals/Coal/Upper%20Big%20Branch/UBBSummary_0.pdf",
+      "pages": 40,
+      "size_bytes": 6191955,
+      "chars": 10961,
+      "score": 110,
+      "matched_must": [
+        "mine",
+        "explosion",
+        "ventilation",
+        "methane"
+      ],
+      "matched_domain": [
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_Mine_Ascensional_Fire_Exp_2024.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Experiments on a Mine System Subjected to Ascensional Airflow Fire and Countermeasures for Mine Rescue",
+      "authors": [
+        "Mingqian Zhang",
+        "Zongxiang Li"
+      ],
+      "year": 2024,
+      "venue": "Fire",
+      "doi": "10.3390/fire7070223",
+      "cites": 5,
+      "source_url": "https://www.mdpi.com/2571-6255/7/7/223/pdf?version=1721116756",
+      "pages": 14,
+      "size_bytes": 4887807,
+      "chars": 38778,
+      "score": 125,
+      "matched_must": [
+        "mine",
+        "ventilation"
+      ],
+      "matched_domain": [
+        "carbon monoxide",
+        "toxic gas",
+        "reversal",
+        "spontaneous combustion",
+        "fire",
+        "confined space",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_Mine_Fire_Fuzzy_SHAW_2020.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Application of Fuzzy Logic for Predicting of Mine Fire in Underground Coal Mine",
+      "authors": [
+        "Esmatullah Danish",
+        "Mustafa Onder"
+      ],
+      "year": 2020,
+      "venue": "Safety and Health at Work",
+      "doi": "10.1016/j.shaw.2020.06.005",
+      "cites": 77,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7502667/",
+      "pages": 13,
+      "size_bytes": 3171316,
+      "chars": 52920,
+      "score": 145,
+      "matched_must": [
+        "case study",
+        "mine",
+        "explosion",
+        "ventilation",
+        "methane",
+        "wireless sensor"
+      ],
+      "matched_domain": [
+        "carbon monoxide",
+        "toxic gas",
+        "spontaneous combustion",
+        "fire",
+        "india",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_Mine_MultiLayer_Digital_Twin_2025.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Development of an Advanced Multi-Layer Digital Twin Conceptual Framework for Underground Mining Operations",
+      "authors": [
+        "Carlos Cacciuttolo",
+        "Edison Atencio",
+        "Seyedmilad Komarizadehasl",
+        "José Antonio Lozano-Galant"
+      ],
+      "year": 2025,
+      "venue": "Sensors",
+      "doi": "10.3390/s25216650",
+      "cites": 23,
+      "source_url": "https://www.mdpi.com/1424-8220/25/21/6650/pdf",
+      "pages": 41,
+      "size_bytes": 6023612,
+      "chars": 132852,
+      "score": 135,
+      "matched_must": [
+        "case study",
+        "mine",
+        "explosion",
+        "ventilation",
+        "methane",
+        "digital twin",
+        "wireless sensor"
+      ],
+      "matched_domain": [
+        "carbon monoxide",
+        "toxic gas",
+        "fire",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_Mine_Roadway_Smoke_Test_2023.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Smoke dispersion test and emergency control plan of fire in mine roadway during downward ventilation",
+      "authors": [
+        "Dongjie Hu",
+        "Zongxiang Li",
+        "Haiwen Wang",
+        "Haoyu Xu",
+        "Chuntong Miao"
+      ],
+      "year": 2023,
+      "venue": "Scientific Reports",
+      "doi": "10.1038/s41598-023-30779-6",
+      "cites": 14,
+      "source_url": "https://www.nature.com/articles/s41598-023-30779-6.pdf",
+      "pages": 11,
+      "size_bytes": 2961615,
+      "chars": 40190,
+      "score": 110,
+      "matched_must": [
+        "mine",
+        "ventilation"
+      ],
+      "matched_domain": [
+        "carbon monoxide",
+        "reversal",
+        "fire",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_Pike_River_Royal_Commission_Vol1_2012.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Royal Commission on the Pike River Coal Mine Tragedy — Volume 1: Overview",
+      "authors": [
+        "Royal Commission on the Pike River Coal Mine Tragedy"
+      ],
+      "year": 2012,
+      "venue": "NZ Royal Commission",
+      "doi": "nzgov:pikeriver_vol1_2012",
+      "cites": 0,
+      "source_url": "https://pikeriver.royalcommission.govt.nz/vwluResources/Final-Report-Volume-One/$file/ReportVol1-whole.pdf",
+      "pages": 44,
+      "size_bytes": 1487160,
+      "chars": 117930,
+      "score": 115,
+      "matched_must": [
+        "mine",
+        "explosion",
+        "ventilation",
+        "methane"
+      ],
+      "matched_domain": [
+        "fire",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_Pike_River_Royal_Commission_Vol2_2012.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Royal Commission on the Pike River Coal Mine Tragedy — Volume 2: Detailed Findings",
+      "authors": [
+        "Royal Commission on the Pike River Coal Mine Tragedy"
+      ],
+      "year": 2012,
+      "venue": "NZ Royal Commission",
+      "doi": "nzgov:pikeriver_vol2_2012",
+      "cites": 0,
+      "source_url": "https://pikeriver.royalcommission.govt.nz/vwluResources/Final-Report-Volume-Two/$file/ReportVol2-whole.pdf",
+      "pages": 404,
+      "size_bytes": 5780937,
+      "chars": 124289,
+      "score": 130,
+      "matched_must": [
+        "mine",
+        "explosion",
+        "ventilation",
+        "methane"
+      ],
+      "matched_domain": [
+        "carbon monoxide",
+        "spontaneous combustion",
+        "fire",
+        "india",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_Polish_High_Methane_Mines_2020.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Enhancing Safety in the Polish High-Methane Coal Mines: an Overview",
+      "authors": [
+        "Nikodem Szlazak",
+        "Dariusz Obracaj",
+        "Justyna Swolkień"
+      ],
+      "year": 2020,
+      "venue": "Mining Metallurgy & Exploration",
+      "doi": "10.1007/s42461-020-00190-0",
+      "cites": 43,
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s42461-020-00190-0.pdf",
+      "pages": 13,
+      "size_bytes": 631629,
+      "chars": 59822,
+      "score": 125,
+      "matched_must": [
+        "case study",
+        "mine",
+        "explosion",
+        "ventilation",
+        "methane"
+      ],
+      "matched_domain": [
+        "spontaneous combustion",
+        "fire",
+        "india",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_Reversal_Vent_Gas_2025.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Simulation of Gas Migration in Mines During Reversal Ventilation: A Case Study",
+      "authors": [
+        "Mingqian Zhang",
+        "Zongxiang Li"
+      ],
+      "year": 2025,
+      "venue": "Fire",
+      "doi": "10.3390/fire8040158",
+      "cites": 3,
+      "source_url": "https://www.mdpi.com/2571-6255/8/4/158/pdf",
+      "pages": 12,
+      "size_bytes": 3886521,
+      "chars": 35277,
+      "score": 135,
+      "matched_must": [
+        "case study",
+        "mine",
+        "explosion",
+        "ventilation",
+        "methane"
+      ],
+      "matched_domain": [
+        "carbon monoxide",
+        "toxic gas",
+        "reversal",
+        "spontaneous combustion",
+        "fire",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_Turkish_Mine_Vent_Failures_2026.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Failure to learn from the past: Persistent ventilation vulnerabilities in Turkish underground coal mines",
+      "authors": [
+        "K. Baris"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Coal Science & Technology",
+      "doi": "10.1007/s40789-026-00894-6",
+      "cites": 1,
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s40789-026-00894-6.pdf",
+      "pages": 26,
+      "size_bytes": 10310318,
+      "chars": 96459,
+      "score": 135,
+      "matched_must": [
+        "mine",
+        "explosion",
+        "ventilation",
+        "methane"
+      ],
+      "matched_domain": [
+        "carbon monoxide",
+        "toxic gas",
+        "reversal",
+        "spontaneous combustion",
+        "fire",
+        "india",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_Underground_Mine_IoT_WSN_2024.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "Internet of Things Long-Range-Wide-Area-Network-Based Wireless Sensors Network for Underground Mine Monitoring",
+      "authors": [
+        "Carlos Cacciuttolo",
+        "Edison Atencio",
+        "Seyedmilad Komarizadehasl",
+        "José Antonio Lozano-Galant"
+      ],
+      "year": 2024,
+      "venue": "Sensors",
+      "doi": "10.3390/s24216971",
+      "cites": 57,
+      "source_url": "https://www.mdpi.com/1424-8220/24/21/6971/pdf",
+      "pages": 31,
+      "size_bytes": 4653614,
+      "chars": 104960,
+      "score": 130,
+      "matched_must": [
+        "case study",
+        "mine",
+        "explosion",
+        "ventilation",
+        "digital twin",
+        "wireless sensor"
+      ],
+      "matched_domain": [
+        "toxic gas",
+        "fire",
+        "india",
+        "coal"
+      ],
+      "matched_quant": []
+    },
+    {
+      "file": "CS_Vent_Methane_Spont_Comb_2020.pdf",
+      "bucket": "B7_Case_Studies",
+      "bucket_name": "Real-World Mine Disaster, Digital Twin, WSN & Industrial Gas Leak Case Studies",
+      "title": "The Impact of the Ventilation System on the Methane Release Hazard and Spontaneous Combustion of Coal in the Area of Exploitation — A Case Study",
+      "authors": [
+        "Magdalena Tutak",
+        "Jarosław Brodny",
+        "Dawid Szurgacz",
+        "Leszek Sobik",
+        "Sergey Zhironkin"
+      ],
+      "year": 2020,
+      "venue": "Energies",
+      "doi": "10.3390/en13184891",
+      "cites": 85,
+      "source_url": "https://www.mdpi.com/1996-1073/13/18/4891/pdf",
+      "pages": 31,
+      "size_bytes": 10223272,
+      "chars": 90556,
+      "score": 130,
+      "matched_must": [
+        "case study",
+        "mine",
+        "explosion",
+        "ventilation",
+        "methane"
+      ],
+      "matched_domain": [
+        "carbon monoxide",
+        "spontaneous combustion",
+        "fire",
+        "india",
+        "coal"
+      ],
+      "matched_quant": []
+    }
+  ]
+}

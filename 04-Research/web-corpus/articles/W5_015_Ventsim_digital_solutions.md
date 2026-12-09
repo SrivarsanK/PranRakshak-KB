@@ -1,0 +1,415 @@
+---
+type: web-article
+project: "PranRakshak"
+track: "W5_Industry_VoD_BLE_DigitalTwin"
+title: "Ventsim digital solutions"
+url: "https://www.chartindustries.com/Products/Ventsim"
+domain: "www.chartindustries.com"
+published: ""
+words: 2101
+source_channel: "firecrawl"
+keywords:
+  - "mine"
+  - "mining"
+  - "tunnel"
+  - "gas"
+  - "ventilation"
+  - "blast"
+  - "ble"
+  - "fire"
+  - "airflow"
+  - "dispersion"
+  - "vod"
+scraped_at: "2026-12-09T15:16:43+05:30"
+---
+
+# Ventsim digital solutions
+
+- **URL:** https://www.chartindustries.com/Products/Ventsim · **Source:** `www.chartindustries.com` · **Published:** `n/a` · **Words:** `2,101` · **Channel:** `firecrawl_search:Howden Ventsim CONTROL ventilation on demand under`
+
+---
+
+### [Solutions](https://www.chartindustries.com/Products)
+
+Close
+
+### [Businesses](https://www.chartindustries.com/Businesses-Brands)
+
+Close
+
+[Air-X-Changers](https://www.chartindustries.com/Businesses-Brands/Air-X-Changers) [Chart China](https://www.chartindustries.com/Businesses-Brands/Chart-China) [Chart Ferox](https://www.chartindustries.com/Businesses-Brands/Chart-Ferox) [ChartMarine](https://www.chartindustries.com/Businesses-Brands/ChartMarine) [ChartWater](https://www.chartindustries.com/chartwater) [CPI](https://www.chartindustries.com/Businesses-Brands/CPI-Compression) [Cryogenic Service Center](https://www.chartindustries.com/Businesses-Brands/Cryogenic-Service-Center) [Cryonorm](https://www.chartindustries.com/Businesses-Brands/Cryonorm) [Cryo Technologies](https://www.chartindustries.com/Businesses-Brands/Cryo-Technologies) [Earthly Labs](https://www.chartindustries.com/Businesses-Brands/Earthly-Labs) [FEMA](https://www.chartindustries.com/Businesses-Brands/FEMA) [Flow Instruments](https://www.chartindustries.com/Businesses-Brands/Flow) [Fronti Fabrications](https://www.chartindustries.com/Businesses-Brands/Fronti-Fabrications) [GOFA](https://www.chartindustries.com/Businesses-Brands/GOFA) [Howden](https://www.chartindustries.com/Businesses-Brands/Howden) [Hudson](https://www.chartindustries.com/Businesses-Brands/Hudson) [IMB](https://www.chartindustries.com/IMB) [LA Turbine](https://www.chartindustries.com/Businesses-Brands/LA-Turbine) [Maintenance Partners by Howden](https://www.chartindustries.com/Businesses-Brands/Maintenance-Partners-by-Howden) [Smithco](https://www.chartindustries.com/Businesses-Brands/Smithco) [Spencer Turbine](https://www.chartindustries.com/Businesses-Brands/Spencer-Turbine) [VCT Vogel](https://www.chartindustries.com/Businesses-Brands/VCT-Vogel) [VRV](https://www.chartindustries.com/VRV)
+
+![Businesses](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/backgrounds/nexusofcleanforheader-1366x650.jpg?ext=.jpg)
+
+### [We are Chart](https://www.chartindustries.com/We-Are-Chart)
+
+Close
+
+[Articles](https://www.chartindustries.com/Articles) [Corporate Responsibility](https://www.chartindustries.com/We-Are-Chart/Corporate-Responsibility) [Environmental, Social & Governance](https://www.chartindustries.com/We-Are-Chart/ESG) [History](https://www.chartindustries.com/We-Are-Chart/History) [Investors](https://www.chartindustries.com/Investors) [Leadership](https://www.chartindustries.com/We-Are-Chart/Our-Leadership) [Locations & Contacts](https://www.chartindustries.com/Locations) [News Archive, Events & Trainings](https://www.chartindustries.com/News-And-Events) [Video Library](https://www.chartindustries.com/We-Are-Chart/Video-Library)
+
+![We are Chart](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/backgrounds/chart-china-new-768x416.jpg?ext=.jpg)
+
+### [Careers](https://www.chartindustries.com/careers)
+
+Close
+
+![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/banners/ventsim2.png?ext=.png)
+
+### Ventsim
+
+A software suite enabling the design and simulation of underground mine and tunnel ventilation systems with controls for safe and efficient operation.
+
+## World-class ventilation-optimized systems drive energy savings to contribute to net-zero commitments
+
+Ventsim originated as mining management software in 1993. Today it ensures operations within mines and tunnels are safe and efficient. Our core team of developers are specialists in underground and open cut environments and possess unique programming skills to make sure that our software is designed to suit the demanding requirements of underground ventilation design and operation.
+
+![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/products/ventsim/vd-image-2.jpg?ext=.jpg)
+
+## Ventsim DESIGN
+
+- Compressible Flows – compressible airflows effects at depth are modelled
+- Thermodynamic environmental simulation
+- Heating and Cooling – includes heat or refrigeration options in network analysis
+- Rock Thermal Input – predicts heat and moisture emanating from rock strata
+- Diesel Equipment – predicts heat and humidity generated by diesel equipment
+
+- Natural ventilation – uses thermodynamics to simulate natural ventilation effects
+- Dynamic blasting – Blasting fume animated dynamic spread time and clearance time dispersion
+- Diesel Particulate Simulation – utilises diesel engine sources to estimate DPM levels throughout the mine
+- Dynamic Heat and Gas Distribution – Individual heat and gas time based simulation and spread through model with graphing
+
+## Ventsim CONTROL
+
+- Achieve energy savings on your ventilation system of between 10 to 70% by increasing system efficiency and reducing power use
+- Maximise health and safety by automating ventilation equipment and increasing airflow to active levels
+- Increase production by clearing blast gases faster, decreasing downtime up to 3 hours per production blast
+- Reduce carbon footprint by optimising the system and monitoring the reduction of tonnes of CO2 emissions
+- Maintain safe and compliant working conditions by reducing and monitor contaminant gases
+
+## Airflow Regulators & Dampers:
+
+- Precise, verifiable ventilation control with automatic or manual options
+- Automatic air flow regulator with actuator and the optional grille
+- Automatic air flow regulator frame
+
+### Ventsim DESIGN
+
+Ventsim DESIGN is a complete integrated mine and tunnel ventilation software package for the design and testing of ventilation circuits including airflow, pressure, heat, gases, power, radon, fire and many other types of ventilation information.
+
+The software enables engineers to accurately model, design, evaluate, and optimize underground mine and tunnel ventilation systems by creating an accurate simulation of the ventilation environment. Real-time animated 3D graphics represent actual airway dimensions and shapes with animated airflows.
+
+Ventsim DESIGN is an expert tool that’s useful in all stages of ventilation design, from assessing needs and selecting hardware in the early planning stages to ongoing optimization of everyday operations in a working mine or tunnel.
+
+![Ventsim Design](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/products/ventsim/vd-image-3-alt.jpg)
+
+### Ventsim CONTROL
+
+Ventsim CONTROL utilizes intelligent software connected to hardware devices to remotely monitor, control and automate airflow, heating and cooling to deliver safer, more productive and lower cost ventilation for your mine.
+
+Ventsim CONTROL provides complete management of the ventilation system and includes an in-built energy reporting tool tracking ongoing underground ventilation energy consumption. The solution is scalable from manual remote control right up to a full Ventilation on demand (VOD) system, where the system adjusts mine airflow in real time based on vehicle and personnel position. This can be extended to include Cooling on Demand (CoD) functionality allowing users to monitor temperatures at deeper levels and push back cooled air more efficiently.
+
+![Ventsim Control](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/products/ventsim/vc-image2.jpg)
+
+### Ventilation Engineering Services
+
+Howden mine ventilation engineers use Ventsim DESIGN simulations to create an optimized plan based on your existing mine infrastructure. Hardware and instrumentation is strategically placed in your mine model for maximum productivity based on accurate calculations of power and airflow.
+
+![Ventilation Engineering Services](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/products/ventsim/vc-engineering-services-image.jpg)
+
+### Regulator & Dampers
+
+Howden airflow regulators and dampers are an integral part of Ventsim CONTROL Optimised Mine Ventilation Systems. Howden manufactures any size of louver-type automatic airflow regulators complete with actuators and connectors ready for MCS or MCSg control.
+
+![Regulators and Dampers](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/products/ventsim/vc-regulator-image.jpg)
+
+- [Ventsim DESIGN](https://www.chartindustries.com/Products/Ventsim#tab1)
+- [Ventsim CONTROL](https://www.chartindustries.com/Products/Ventsim#tab2)
+- [Ventilation Engineering Services](https://www.chartindustries.com/Products/Ventsim#tab3)
+- [Regulator & Dampers](https://www.chartindustries.com/Products/Ventsim#tab4)
+
+## Ventsim DESIGN
+
+Ventsim DESIGN is a complete integrated mine and tunnel ventilation software package for the design and testing of ventilation circuits including airflow, pressure, heat, gases, power, radon, fire and many other types of ventilation information.
+
+The software enables engineers to accurately model, design, evaluate, and optimize underground mine and tunnel ventilation systems by creating an accurate simulation of the ventilation environment. Real-time animated 3D graphics represent actual airway dimensions and shapes with animated airflows.
+
+Ventsim DESIGN is an expert tool that’s useful in all stages of ventilation design, from assessing needs and selecting hardware in the early planning stages to ongoing optimization of everyday operations in a working mine or tunnel.
+
+![Ventsim Design](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/products/ventsim/vd-image-3-alt.jpg)
+
+## Ventsim CONTROL
+
+Ventsim CONTROL utilizes intelligent software connected to hardware devices to remotely monitor, control and automate airflow, heating and cooling to deliver safer, more productive and lower cost ventilation for your mine.
+
+Ventsim CONTROL provides complete management of the ventilation system and includes an in-built energy reporting tool tracking ongoing underground ventilation energy consumption. The solution is scalable from manual remote control right up to a full Ventilation on demand (VOD) system, where the system adjusts mine airflow in real time based on vehicle and personnel position. This can be extended to include Cooling on Demand (CoD) functionality allowing users to monitor temperatures at deeper levels and push back cooled air more efficiently.
+
+![Ventsim Control](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/products/ventsim/vc-image2.jpg)
+
+## Ventilation Engineering Services
+
+Howden mine ventilation engineers use Ventsim DESIGN simulations to create an optimized plan based on your existing mine infrastructure. Hardware and instrumentation is strategically placed in your mine model for maximum productivity based on accurate calculations of power and airflow.
+
+![Ventilation Engineering Services](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/products/ventsim/vc-engineering-services-image.jpg)
+
+## Regulator & Dampers
+
+Howden airflow regulators and dampers are an integral part of Ventsim CONTROL Optimised Mine Ventilation Systems. Howden manufactures any size of louver-type automatic airflow regulators complete with actuators and connectors ready for MCS or MCSg control.
+
+![Regulators and Dampers](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/products/ventsim/vc-regulator-image.jpg)
+
+## Additional Resources
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/minefan_article.png?ext=.png)](https://files.chartindustries.com/Howden_Ventsim_SustainableMining_NordicSteelMiningReview_Article.pdf)
+
+### Sustainable Mining
+
+Read our article, published in the Nordic Steel & Mining Review, which describes how Ventsim CONTROL can assist operators in lowering the impact of their mines through increased efficiencies.
+
+
+[Read Article](https://files.chartindustries.com/Howden_Ventsim_SustainableMining_NordicSteelMiningReview_Article.pdf)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/case-transurban.jpg?ext=.jpg)](https://files.chartindustries.com/Howden_Ventsim_Tunnels_Case_Transurban.pdf)
+
+### Transurban Tunnel Design
+
+Transurban selected Ventsim to analyze the performance of their tunnel ventilation, leading to power usage savings of over 10%. Read more in our case study.
+
+
+[Read Case Study](https://files.chartindustries.com/Howden_Ventsim_Tunnels_Case_Transurban.pdf)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/ventsim-logo.jpg?ext=.jpg)](https://ventsim.com/)
+
+### Ventsim.com
+
+Visit the dedicated Ventsim website to learn more about software, hardware, training, purchase options, Ventsim DESIGN, CONTROL, CALCULATE, DESIGN HVAC and more.
+
+
+[Go to Website](https://ventsim.com/)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/ventsim-training.jpg?ext=.jpg)](https://ventsim.com/training/)
+
+### Ventsim Training
+
+Ventsim offers comprehensive ventilation consulting and training for the underground mining and tunneling industries. Leveraging our in-depth expertise in Ventsim software and our real-world experience, we help you to learn how to efficiently design, develop, or expand your ventilation networks safely and more sustainably.
+
+
+[2025 Events](https://ventsim.com/training/)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/howden_mining.jpg?ext=.jpg)](https://files.chartindustries.com/Mine_cooling_and_ventilation.pdf)
+
+### Ventilation & Cooling
+
+Combining the air and gas handling products and mining experience of Howden with Chart's cryogenic expertise creates a unique opportunity for enhanced, efficient cooling solutions for mines.
+
+
+[Read Article](https://files.chartindustries.com/Mine_cooling_and_ventilation.pdf)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/article-ventsim23.jpg?ext=.jpg)](https://files.chartindustries.com/Howden_Ventsim_MineVentEnergyEfficiency_Article.pdf)
+
+### Energy and Ventilation
+
+In this article, first published in the International Mining Magazine, Howden discusses the role that Ventsim CONTROL can play in reducing mine energy consumption.
+
+
+[Read Article](https://files.chartindustries.com/Howden_Ventsim_MineVentEnergyEfficiency_Article.pdf)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/ventsim-control.png?ext=.png)](https://vimeo.com/902926878)
+
+### How Ventsim CONTROL works
+
+Ventsim CONTROL allows you to operate on a fully automated and optimized mine ventilation solution, including Ventilation-On-Demand, based on vehicle and personnel presence. This enables improved production, blast-clearing times, energy savings, and increased safety for underground workers.
+
+
+[Watch Video](https://vimeo.com/902926878)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/minefan_article.png?ext=.png)](https://files.chartindustries.com/Howden_Ventsim_SustainableMining_NordicSteelMiningReview_Article.pdf)
+
+### Sustainable Mining
+
+Read our article, published in the Nordic Steel & Mining Review, which describes how Ventsim CONTROL can assist operators in lowering the impact of their mines through increased efficiencies.
+
+
+[Read Article](https://files.chartindustries.com/Howden_Ventsim_SustainableMining_NordicSteelMiningReview_Article.pdf)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/case-transurban.jpg?ext=.jpg)](https://files.chartindustries.com/Howden_Ventsim_Tunnels_Case_Transurban.pdf)
+
+### Transurban Tunnel Design
+
+Transurban selected Ventsim to analyze the performance of their tunnel ventilation, leading to power usage savings of over 10%. Read more in our case study.
+
+
+[Read Case Study](https://files.chartindustries.com/Howden_Ventsim_Tunnels_Case_Transurban.pdf)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/ventsim-logo.jpg?ext=.jpg)](https://ventsim.com/)
+
+### Ventsim.com
+
+Visit the dedicated Ventsim website to learn more about software, hardware, training, purchase options, Ventsim DESIGN, CONTROL, CALCULATE, DESIGN HVAC and more.
+
+
+[Go to Website](https://ventsim.com/)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/ventsim-training.jpg?ext=.jpg)](https://ventsim.com/training/)
+
+### Ventsim Training
+
+Ventsim offers comprehensive ventilation consulting and training for the underground mining and tunneling industries. Leveraging our in-depth expertise in Ventsim software and our real-world experience, we help you to learn how to efficiently design, develop, or expand your ventilation networks safely and more sustainably.
+
+
+[2025 Events](https://ventsim.com/training/)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/howden_mining.jpg?ext=.jpg)](https://files.chartindustries.com/Mine_cooling_and_ventilation.pdf)
+
+### Ventilation & Cooling
+
+Combining the air and gas handling products and mining experience of Howden with Chart's cryogenic expertise creates a unique opportunity for enhanced, efficient cooling solutions for mines.
+
+
+[Read Article](https://files.chartindustries.com/Mine_cooling_and_ventilation.pdf)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/article-ventsim23.jpg?ext=.jpg)](https://files.chartindustries.com/Howden_Ventsim_MineVentEnergyEfficiency_Article.pdf)
+
+### Energy and Ventilation
+
+In this article, first published in the International Mining Magazine, Howden discusses the role that Ventsim CONTROL can play in reducing mine energy consumption.
+
+
+[Read Article](https://files.chartindustries.com/Howden_Ventsim_MineVentEnergyEfficiency_Article.pdf)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/ventsim-control.png?ext=.png)](https://vimeo.com/902926878)
+
+### How Ventsim CONTROL works
+
+Ventsim CONTROL allows you to operate on a fully automated and optimized mine ventilation solution, including Ventilation-On-Demand, based on vehicle and personnel presence. This enables improved production, blast-clearing times, energy savings, and increased safety for underground workers.
+
+
+[Watch Video](https://vimeo.com/902926878)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/minefan_article.png?ext=.png)](https://files.chartindustries.com/Howden_Ventsim_SustainableMining_NordicSteelMiningReview_Article.pdf)
+
+### Sustainable Mining
+
+Read our article, published in the Nordic Steel & Mining Review, which describes how Ventsim CONTROL can assist operators in lowering the impact of their mines through increased efficiencies.
+
+
+[Read Article](https://files.chartindustries.com/Howden_Ventsim_SustainableMining_NordicSteelMiningReview_Article.pdf)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/case-transurban.jpg?ext=.jpg)](https://files.chartindustries.com/Howden_Ventsim_Tunnels_Case_Transurban.pdf)
+
+### Transurban Tunnel Design
+
+Transurban selected Ventsim to analyze the performance of their tunnel ventilation, leading to power usage savings of over 10%. Read more in our case study.
+
+
+[Read Case Study](https://files.chartindustries.com/Howden_Ventsim_Tunnels_Case_Transurban.pdf)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/ventsim-logo.jpg?ext=.jpg)](https://ventsim.com/)
+
+### Ventsim.com
+
+Visit the dedicated Ventsim website to learn more about software, hardware, training, purchase options, Ventsim DESIGN, CONTROL, CALCULATE, DESIGN HVAC and more.
+
+
+[Go to Website](https://ventsim.com/)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/ventsim-training.jpg?ext=.jpg)](https://ventsim.com/training/)
+
+### Ventsim Training
+
+Ventsim offers comprehensive ventilation consulting and training for the underground mining and tunneling industries. Leveraging our in-depth expertise in Ventsim software and our real-world experience, we help you to learn how to efficiently design, develop, or expand your ventilation networks safely and more sustainably.
+
+
+[2025 Events](https://ventsim.com/training/)
+
+[![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/carousels/howden_mining.jpg?ext=.jpg)](https://files.chartindustries.com/Mine_cooling_and_ventilation.pdf)
+
+### Ventilation & Cooling
+
+Combining the air and gas handling products and mining experience of Howden with Chart's cryogenic expertise creates a unique opportunity for enhanced, efficient cooling solutions for mines.
+
+
+[Read Article](https://files.chartindustries.com/Mine_cooling_and_ventilation.pdf)
+
+## Technical Library
+
+Access and download literature, specifications, case studies and more.
+
+Brochures
+
+
+#### Airflow Regulators & Dampers
+
+Howden airflow regulators and dampers are an integral part of Ventsim™ CONTROL Optimized Mine Ventilation Systems. With designs based on decades of experience and expertise in mine ventilation, Howden offers standard regulators and customized configurations to suit your application requirements.
+
+[Download](https://files.chartindustries.com/Howden_Ventsim_AirflowDampers_Leaflet_US.pdf)
+
+#### Airflow Regulators & Dampers (Spanish)
+
+[Download](https://files.chartindustries.com/Howden_Ventsim_AirflowDampers_Leaflet_ES.pdf)
+
+#### Mine Ventilation Engineering Services
+
+With our engineering expertise and advanced ventilation management systems such as Ventsim™, we can assist in achieving a safe underground environment, reduce downtime and costs, improve reliability and provide efficient life cycle management, all from one point of contact.
+
+[Download](https://files.chartindustries.com/Howden_VentilationEngineeringServices_Leaflet_US.pdf)
+
+Case Studies-Articles
+
+
+#### Energy and Ventilation Efficiency in Mining
+
+An article discussing how Ventsim CONTROL delivers energy efficiency in underground mines
+
+[Download](https://files.chartindustries.com/Howden_Ventsim_MineVentEnergyEfficiency_Article.pdf)
+
+#### Keeping in step with sustainable mining through optimised ventilation
+
+An article, published in the Nordic Steel & Mining Review, which describes how Ventsim CONTROL can assist operators in lowering the impact of their mines through increased efficiencies.
+
+[Download](https://files.chartindustries.com/Howden_Ventsim_SustainableMining_NordicSteelMiningReview_Article.pdf)
+
+#### Mine Ventilation and Cooling
+
+Combining the air and gas handling products and mining experience of Howden with Chart's cryogenic expertise creates a unique opportunity for enhanced, efficient cooling solutions for mines.
+Article first published in Engineering News & Mining Weekly.
+
+[Download](https://files.chartindustries.com/Mine_cooling_and_ventilation.pdf)
+
+#### Selection of mining VOD cases
+
+Results from case studies of Ventilation on Demand systems at three typical underground mines.
+
+[Download](https://files.chartindustries.com/Howden_VentsimVOD_Mining_Cases.pdf)
+
+#### Ventilation Control Goldcorp Eleonore
+
+Ventilation control delivers dramatic cost reduction at Canadian Gold mine.
+
+[Download](https://files.chartindustries.com/Howden_Ventsim_Case_Eleonore_US.pdf)
+
+#### Ventilation on Demand for Hard Rock
+
+Working with a North American hard rock mine to introduce a Ventilation on Demand system using SmartEXEC technology.
+
+[Download](https://files.chartindustries.com/Howden_VOD_Mining_Case_hardrock.pdf)
+
+#### Ventsim CONTROL Fresnillo
+
+Ventsim™ CONTROL ready fans to end need for retrofits at Mexican Gold and Silver mines.
+
+[Download](https://files.chartindustries.com/Howden_Ventsim_Mining_Case_Fresnillo_US.pdf)
+
+## Connect With Us
+
+To raise an enquiry or contact us about this product, please use the details provided or click the Contact Us button and follow the instructions.
+
+
+**Main Office**
+**+61 7 3733 0760**
+
+**North America**
+**+1 450 923 0400**
+
+Contact Us
+
+![](https://chartwebstorage.blob.core.windows.net/cms/chartindustries/media/img/banners/ventsim2.png?ext=.png)

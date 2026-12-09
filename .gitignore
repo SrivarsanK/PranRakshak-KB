@@ -2,3 +2,6 @@
 .obsidian/workspace-mobile.json
 .DS_Store
 Thumbs.db
+04-Research/papers/*.pdf
+04-Research/papers/**/*.pdf
+04-Research/papers/My Downloads/
