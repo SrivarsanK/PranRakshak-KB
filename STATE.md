@@ -28,7 +28,7 @@ tags:
     - **Mandatory Authenticity Sign-Off (Slide 8):** Post-Stage 2 fabrication/wiring photos + team photo in university lab holding printed **Team ID (`VK26-IITH-SM-0275`) + Date Card** next to prototype.
 - **Core Specs & Evidence Corpus Complete (`SEC-01` & `SEC-05`):**
   - [[01-Architecture/BLE-Active-Airflow-Leak-Pinpointing-Spec]] & [[01-Architecture/Mine-Digital-Clone-And-Simulator-Spec]] written (`ADR-011`–`ADR-014` logged in [[DECISIONS]]).
-  - **Full-Text PDF Library ([[04-Research/papers/CATALOG]]):** `57` verified English PDFs locally on disk (`B1`–`B6` core physics/STE/VoD/BLE/rigs/sensors + `B7` `24` real-world Indian & global case studies including CSIR-CIMFR, IIT-ISM Dhanbad, SCCL Adriyala, NIOSH, MSHA Upper Big Branch, NZ Pike River Vol 1 & 2; raw PDFs gitignored, catalog & manifest synced to `PranRakshak-KB`).
+  - **Full-Text PDF Library ([[04-Research/papers/CATALOG]]):** `57` verified English PDFs (`224.9 MB`, max `20.4 MB`/file; `B1`–`B6` core physics/STE/VoD/BLE/rigs/sensors + `B7` `24` real-world Indian & global case studies including CSIR-CIMFR, IIT-ISM Dhanbad, SCCL Adriyala, NIOSH, MSHA Upper Big Branch, NZ Pike River Vol 1 & 2) tracked directly in `PranRakshak-KB` for teammates.
   - **Scraped Web & News Corpus ([[04-Research/web-corpus/CATALOG]]):** `184` full-text Markdown articles (`209,617` words) + `217` harvested URLs across `W1`–`W7` (Telangana/Hyderabad, Tamil Nadu, Pan-India DGMS/PIB, Global Mine Disasters, Commercial VoD/BLE/Digital Twin, Sensors/CMR 2017/ESP-BLE-MESH, Wikipedia Dossiers) — Firecrawl-enriched and tracked directly in `PranRakshak-KB` for teammates.
 - **Sharing & Sync Live:**
   - Private KB GitHub repo: `https://github.com/SrivarsanK/PranRakshak-KB`
@@ -49,7 +49,7 @@ tags:
 ## Recent Sessions
 
 <!-- knowledge-os:sessions:start -->
-- [[05-Sessions/2026-12-09-1ecfc3f7|2026-12-09-1ecfc3f7.md]] — as soon as the setup is done continue with the research "also go through articles, news, c
+- [[05-Sessions/2026-12-09-1ecfc3f7|2026-12-09-1ecfc3f7.md]] — push to github so that i can share to my teammates next will be the deep reading
 - [[05-Sessions/2026-12-08-1ecfc3f7|2026-12-08-1ecfc3f7.md]] — this is the ppt we need to submit along with the video demonstrating our hardware prototyp
 - **2026-12-08:** [[05-Sessions/2026-12-08-knowledge-base-init|Knowledge Base Initialization & Full Repository Comprehension]] — Onboarded `PranRakshak` via `ctx init`, audited all hardware/CAD/FEA/PDF artifacts, authored `SEC-00`–`SEC-08` notes and `ADR-001`–`ADR-010`.
 <!-- knowledge-os:sessions:end -->
