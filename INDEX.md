@@ -10,7 +10,7 @@ teamId: "VK26-IITH-SM-0275"
 repoPath: "C:/Users/Srivarsan/Desktop/PranRakshak"
 notebookId: "cb64a3ed-66ca-4fd2-86ce-000639111ed5"
 createdAt: "2026-12-08T14:55:47.913Z"
-updatedAt: "2026-12-08T21:44:00+05:30"
+updatedAt: "2026-12-09T23:14:00+05:30"
 tags:
   - project
   - project/pranrakshak
@@ -28,29 +28,29 @@ tags:
 
 ![[01-Architecture/assets/pran-rakshak-banner.png]]
 
-> [!abstract] Project Snapshot (Verified 2026-12-08)
-> - **Core System:** Offline underground mine & industrial-corridor gas-leak localization platform combining **dense ESP32-C3 BLE Mesh sensing nodes** and an **on-site Raspberry Pi 4 gateway + Mine Digital Clone** — detecting $\text{CH}_4$, $\text{CO}$, $\text{H}_2\text{S}$ threshold/slope surges, sounding immediate local worker alarms (`<5 s` `[Node A, Node B]` bracket), and **pinpointing exact meter leak coordinates ($\hat{x}_s \pm \sigma_x$) via safe unidirectional VoD airflow step-up + local $\int u\,\mathrm{d}t$ flush integration**.
-> - **Master Design Specs (Ready for Review):**
->   - [[01-Architecture/BLE-Active-Airflow-Leak-Pinpointing-Spec|📐 BLE + Active-Airflow Gas-Leak Pinpointing Spec]]
->   - [[01-Architecture/Mine-Digital-Clone-And-Simulator-Spec|🖥️ Mine Digital Clone (2D + 2.5D Isometric) & Physics Simulator Spec]]
-> - **Competition & Team:** Vishwakarma Awards 2026–27 (Stage 2 → Stage 3) · **Theme 5: Sustainable Mining — Worker Health, Safety & Environmental Hazard Tracking** · **Team Codemium** (`VK26-IITH-SM-0275`) · Leader: **Kaaviya Varshini V**
-> - **Repository:** `C:/Users/Srivarsan/Desktop/PranRakshak` ([GitHub `SrivarsanK/PranRakshak`](https://github.com/SrivarsanK/PranRakshak)) · **Branch:** `main` (`aa3cd49`, 11 commits, clean working tree)
+> [!abstract] Project Snapshot (Verified 2026-12-09)
+> - **Core System:** Offline wall-mounted underground mine & industrial-corridor gas-leak localization platform (`ADR-016`, `ADR-017`) combining **fixed ESP32-C3 BLE Mesh wall nodes + dedicated USB Portal Bridge** and an **offline Python FastAPI/SQLite Gateway + 5-Page Graphite Specialist Mine Control Portal** — detecting gas threshold/slope surges, sounding immediate local alarms (`<5 s` `[Node A, Node B]` bracket), and **pinpointing exact meter leak coordinates ($\hat{x}_s \pm \sigma_x$) via safe unidirectional VoD airflow step-up + on-node $\int u\,\mathrm{d}t$ flush integration + 5-gate 1D-FVM MAP solver**.
+> - **Master Design Specs & Field Build Guides:**
+>   - [[01-Architecture/BLE-Active-Airflow-Leak-Pinpointing-Spec|📐 BLE + Active-Airflow Gas-Leak Pinpointing Spec]] · [[01-Architecture/Mine-Digital-Clone-And-Simulator-Spec|🖥️ Mine Digital Clone (2D + 2.5D Isometric) & Physics Simulator Spec]]
+>   - [[03-Roadmap/Hackathon-Build-Plan|🛠️ Dec 9–20 Hackathon Build Plan]] · `03-Roadmap/PRAN-RAKSHAK-Hardware-Setup-Guide.pdf` (6 pp.) · `03-Roadmap/PRAN-RAKSHAK-Budget-And-Cost-Cut-Plan.pdf` (4 pp.)
+> - **Competition & Team:** Vishwakarma Awards 2026–27 (Stage 3 Functional Prototype, due **Dec 20, 2026**) · **Theme 5: Sustainable Mining — Worker Health, Safety & Environmental Hazard Tracking** · **Team Codemium** (`VK26-IITH-SM-0275`) · Leader: **Kaaviya Varshini V**
+> - **Repository:** `C:/Users/Srivarsan/Desktop/PranRakshak` ([GitHub `SrivarsanK/PranRakshak`](https://github.com/SrivarsanK/PranRakshak)) · **Branch:** `main` (`a0aae1b`, `41` commits, `43/43` pytest PASS, Phase 2 cleanly archived in `phase-2/`)
 > - **Database Views:** [[PranRakshak.base|📊 Open PranRakshak Bases Dashboard]]
 
 ---
 
 ## 🎯 Honest Evidence Maturity Matrix
 
-A core engineering principle of PRAN RAKSHAK ([[DECISIONS#ADR-002 · Strict Evidence Honesty & Template-Example Exclusion|ADR-002]]) is separating **verified repository artifacts** from **design specifications** and **open blockers**:
+A core engineering principle of PRAN RAKSHAK ([[DECISIONS#ADR-002 · Strict Evidence Honesty & Template-Example Exclusion|ADR-002]]) is separating **verified repository artifacts** from **pending physical hardware measurements**:
 
 | Domain | Artifact | Status | Key Note / Limitation |
 |---|---|---|---|
-| **BLE Leak-Pinpointing Spec** | [[01-Architecture/BLE-Active-Airflow-Leak-Pinpointing-Spec]] | ✅ **Spec Complete (No Code Yet)** | `11-byte` unsegmented BLE Mesh protocol, `10 Hz` $\tau_s$ deconvolution + $\int u\,\mathrm{d}t$ integral, MAP fusion, `LiFePO4` + solid-state Pitot node BOM |
-| **Mine Digital Clone Spec** | [[01-Architecture/Mine-Digital-Clone-And-Simulator-Spec]] | ✅ **Spec Complete (No Code Yet)** | Offline RPi 4 (`<4.5 W`) FastAPI + SQLite + 1D Finite-Volume Taylor-ADE simulator + `2D ↔ 2.5D Isometric` specialist console |
+| **Phase 3 Gateway & 5-Gate Solver** | `gateway/` + `topologies/` + `tests/` | ✅ **Built & Verified (`43/43` pytest)** | `11B` BLE codec (`0xC1–0xC4`), SHA-256 WAL blackbox + ops tables, `analytics.py`, 1D-FVM twin, **25/25** Stage A/B Monte Carlo (`0.130 m` / `7.22%` median error), `LIVE` HTTP `403` lock |
+| **Phase 3 5-Page Specialist Portal** | `web/` (`140.95 KiB` CRLF, `0` CDNs) | ✅ **Built & Verified (Playwright + Live Chrome)** | Unslopped Graphite Light/Dark UI (`Overview`/`Sensors`/`Health`/`Forecast`/`Logs`), `1`–`5` & `T` keys, map click-through, `0` WCAG AA / console errors (`1440`/`1280`/`1840`/`375px`) |
+| **Phase 3 ESP32-C3 Edge Firmware** | `firmware/` (`common/`, `sensor_node/`, `portal_bridge/`) | ✅ **Host-Compiled & Parity-Verified** | ISO C11 `10 Hz` Savitzky–Golay + `T90/2.3026` DSP compiled `/std:c11 /W4 /WX` (`0` warnings), bit-exact `8B` PDU & `20B` CRC-16 parity; awaiting physical ESP32-C3 flashing |
+| **Physical `3.0 m Ø110 mm` PVC Rig** | `03-Roadmap/PRAN-RAKSHAK-Hardware-Setup-Guide.pdf` | 🟡 **Procurement & Assembly (`Dec 10–19`)** | `₹3,575–₹4,445` PoC BOM locked; requires physical `N ≥ 18` bench trials (`LIVE BLE HARDWARE LOCK`) + 2 videos + Team ID/Date Card photo before Dec 20 |
 | **Case Studies & Literature** | [[04-Research/_MOC\|Research Corpus (`04-Research/`)]] | ✅ **Grounded & Cited** | `57` PDFs + `184` web articles (`D1`–`D7` dossiers, Master Source Index, Telangana/TN/Pan-India disasters, Taylor/STE/BLE calibration) |
-| **Schematic (Stage 2 Rev A)** | 4-sheet KiCad 10 project (`hardware/kicad/`) | ✅ **0 ERC errors**, 125 netlist checks | ⚠️ 68 unassigned footprints; wearable-helmet variant (`2.4–3.1 h` runtime, `150 s` `MQ-7B` cycle) |
-| **PCB Draft (Stage 2 Rev A)** | Standalone 2-layer 52 × 88 mm carrier (`hardware/pcb/`) | ❌ **Fails native DRC** (`5` err, `56` warn, `33` unconn.) | ❌ Divergent circuitry (`ADS1115`, no charger/regulators) — unsynchronized with schematic |
-| **CAD & Lid FEA** | `cad/VKA2026.step` + `simulation/lid-pressure/` | ✅ 4 solved P2 meshes (`42,564` DOFs, `<2%` conv.) | ⚠️ `100 × 70 × 25 mm` housing; assumed polymer (`E=2000 MPa`), `10 N` load, non-IS bench prototype |
+| **Stage 2 Schematic, PCB, CAD & FEA** | Archived intact in `phase-2/` (`9f3a3df`) | 📦 **Archived Stage 2 Baseline** | 4-sheet KiCad Rev A (`0` ERC err, `68` warnings), standalone PCB carrier (`5` DRC err), `VKA2026.step` + 4-mesh P2 lid FEA (`42,564` DOFs, `<2%` conv.) |
 
 ---
 
@@ -58,11 +58,11 @@ A core engineering principle of PRAN RAKSHAK ([[DECISIONS#ADR-002 · Strict Evid
 
 | Marker | Section | What Lives Here | Primary Entry |
 |---|---|---|---|
-| `SEC-00` | ⚡ **Live Handoff** | Current git HEAD (`aa3cd49`), written BLE & Digital Clone specs awaiting review, recent sessions | [[STATE]] |
-| `SEC-01` | 🏗️ **01 Architecture** | BLE Leak-Pinpointing Spec, Mine Digital Clone Spec, Stage 2 KiCad schematic, PCB DRC diff, CAD/FEA, Safety/FMEA | [[01-Architecture/_MOC]] |
-| `SEC-02` | 📜 **02 Track Record** | Page-by-page Stage 2 PDF provenance, excluded template claims, SHA-256 verification audit, 11-commit ledger | [[02-Track-Record/_MOC]] |
-| `SEC-03` | ⚖️ **Decisions (ADRs)** | Settled hardware, power, BLE protocol, localization math, Digital Clone, and evidence ADRs (`ADR-001`–`ADR-014`) | [[DECISIONS]] |
-| `SEC-04` | 🗺️ **03 Roadmap** | Prioritized 11-blocker register (`BLK-01`–`BLK-11`) & Stage 3 fabrication/validation plan | [[03-Roadmap/_MOC]] |
+| `SEC-00` | ⚡ **Live Handoff** | Current git HEAD (`a0aae1b`), verified Phase 3 software/portal/firmware stack, Dec 10–19 hardware sprint, recent sessions | [[STATE]] |
+| `SEC-01` | 🏗️ **01 Architecture** | Phase 3 codebase overview, BLE Leak-Pinpointing Spec, Mine Digital Clone Spec, archived Stage 2 KiCad/PCB/CAD/FEA/FMEA notes | [[01-Architecture/_MOC]] |
+| `SEC-02` | 📜 **02 Track Record** | Stage 2 PDF provenance, excluded template claims, Phase 2 & Phase 3 verification audits, 41-commit ledger | [[02-Track-Record/_MOC]] |
+| `SEC-03` | ⚖️ **Decisions (ADRs)** | Settled hardware, power, BLE protocol, localization math, Digital Clone, empirical calibration, frugal PoC, and UI ADRs (`ADR-001`–`ADR-017`) | [[DECISIONS]] |
+| `SEC-04` | 🗺️ **03 Roadmap** | Master Dec 9–20 Build Plan, 3 TDD plans, 2 printable field PDFs, Stage 3 PPT/Video blueprint, and 11-blocker register (`BLK-01`–`BLK-11`) | [[03-Roadmap/_MOC]] |
 | `SEC-05` | 🔬 **04 Research** | First-principles whys, Indian accident case studies, STE/BLE literature review, audience/feasibility verdict, datasheets | [[04-Research/_MOC]] |
 | `SEC-06` | 📝 **05 Sessions** | Auto-captured (`Stop` hook) and manual (`ctx note`) engineering session logs | [[05-Sessions/_MOC]] |
 | `SEC-07` | ⚙️ **06 Operations** | Reproducible KiCad 10 CLI ERC/DRC, Python 3.12 FEA pipeline, SVG generator, `.gitattributes`, `ctx` CLI & Drive links | [[06-Operations/_MOC]] |

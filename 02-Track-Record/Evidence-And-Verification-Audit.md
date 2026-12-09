@@ -4,7 +4,7 @@ project: "PranRakshak"
 section: "02-Track-Record"
 sectionId: "SEC-02"
 status: active
-updatedAt: "2026-12-08T20:34:00+05:30"
+updatedAt: "2026-12-09T23:14:00+05:30"
 tags:
   - audit
   - verification
@@ -72,4 +72,19 @@ Tracks what must be measured and published to graduate PRAN RAKSHAK from Stage 2
 | 9 | **Offline Gateway Operation** | ⬜ Not started | Telemetry, local alerts, and 7-day logging verified with zero internet/WAN interface |
 | 10 | **Zone Localization** | ⬜ Not started | Mapped corridor blueprint: ground-truth worker position vs gateway reported nearest-node zone |
 | 11 | **Power & 8 h Endurance** | ⬜ Not started (2.4–3.1 h calc. gap) | Measured current profile across heater/Wi-Fi/motor peaks, thermal image, full discharge curve |
-| 12 | **Fault Handling** | ⬜ Not started | Stale packet (>10 s) rejection, stuck sensor (>60 s) fault flag, watchdog reset, brownout recovery |
+| 12 | **Fault Handling** | 🟡 Software/Firmware Verified (`43/43` pytest) | Hardware-in-loop confirmation of stale packet (`>10 s`), stuck sensor (`>60 s`), watchdog reset, and brownout recovery on physical ESP32-C3 nodes |
+
+---
+
+## 4. Phase 3 Verified Software, Firmware, Physics Twin & Portal Audit (`main` @ `a0aae1b`)
+
+All Stage 2 artifacts above remain preserved byte-exact under `phase-2/` (`9f3a3df`). Phase 3 active verification at repo root:
+
+| Check | Scope / Path | Verified Result (`2026-12-09`) |
+|---|---|---|
+| **Integrated `pytest` Suite** | `tests/` (`8` test modules) | ✅ **`43 / 43` passed** (`30.22 s`, Python 3.14.6) |
+| **25-Leak Monte Carlo Gate** | `gateway/pinpoint_solver.py` + `twin_physics_sim.py` (`bench_pvc_110mm.json`, `20%` BLE drop, `3.5 s` jitter) | ✅ **`25/25`** Stage A (`100%`), **`25/25`** Stage B (`100%`), median error **`0.130 m` (`7.22%` of `1.80 m` span)**; **`100%`** transient `3 s` puff rejection (`G2_mass_balance`) |
+| **Native ISO C11 Firmware Parity** | `firmware/common/edge_dsp.c` + `protocol_wire.h` | ✅ Compiled MSVC `/std:c11 /W4 /WX` with **`0` warnings**; bit-exact `8B` LE BLE PDU & `20B` CRC-16 serial parity with `gateway/protocol.py` |
+| **Offline Bundle & Live Lock** | `web/*` + `gateway/server.py` | ✅ **`140.95 KiB`** (`144,332 B` raw Windows CRLF `< 150 KB`), **`0` external URLs**, `LIVE BLE HARDWARE LOCK` returns `HTTP 403` on all `/api/sim/*` |
+| **Playwright & Live Chrome QA** | Light + Dark (`1440×900`, `1280×800`, `1840px`, `375×812` mobile) | ✅ **`0` console/page/network errors**, **`0` WCAG AA contrast failures**, **`0` slop tells**, keyboard `1`–`5`/`T` & Tunnel Map click-through verified |
+| **Physical Bench Rig Proof** | `3.0 m × Ø110 mm` PVC + `3×` ESP32-C3 + `1×` USB Bridge | ⬜ Pending Dec 10–19 assembly & `N ≥ 18` empirical trials (`LIVE BLE HARDWARE LOCK` + `/api/trials/export.csv`) |
