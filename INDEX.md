@@ -47,7 +47,7 @@ A core engineering principle of PRAN RAKSHAK ([[DECISIONS#ADR-002 · Strict Evid
 |---|---|---|---|
 | **BLE Leak-Pinpointing Spec** | [[01-Architecture/BLE-Active-Airflow-Leak-Pinpointing-Spec]] | ✅ **Spec Complete (No Code Yet)** | `11-byte` unsegmented BLE Mesh protocol, `10 Hz` $\tau_s$ deconvolution + $\int u\,\mathrm{d}t$ integral, MAP fusion, `LiFePO4` + solid-state Pitot node BOM |
 | **Mine Digital Clone Spec** | [[01-Architecture/Mine-Digital-Clone-And-Simulator-Spec]] | ✅ **Spec Complete (No Code Yet)** | Offline RPi 4 (`<4.5 W`) FastAPI + SQLite + 1D Finite-Volume Taylor-ADE simulator + `2D ↔ 2.5D Isometric` specialist console |
-| **Case Studies & Literature** | [[04-Research/_MOC|5-Note Research Corpus (`04-Research/`)]] | ✅ **Grounded & Cited** | Telangana/TN/Pan-India disasters, Taylor/Bakke-Leach/Hutchinson/Emslie literature, 3-horizon audience wedge, first-principles whys |
+| **Case Studies & Literature** | [[04-Research/_MOC\|Research Corpus (`04-Research/`)]] | ✅ **Grounded & Cited** | `57` PDFs + `184` web articles (`D1`–`D7` dossiers, Master Source Index, Telangana/TN/Pan-India disasters, Taylor/STE/BLE calibration) |
 | **Schematic (Stage 2 Rev A)** | 4-sheet KiCad 10 project (`hardware/kicad/`) | ✅ **0 ERC errors**, 125 netlist checks | ⚠️ 68 unassigned footprints; wearable-helmet variant (`2.4–3.1 h` runtime, `150 s` `MQ-7B` cycle) |
 | **PCB Draft (Stage 2 Rev A)** | Standalone 2-layer 52 × 88 mm carrier (`hardware/pcb/`) | ❌ **Fails native DRC** (`5` err, `56` warn, `33` unconn.) | ❌ Divergent circuitry (`ADS1115`, no charger/regulators) — unsynchronized with schematic |
 | **CAD & Lid FEA** | `cad/VKA2026.step` + `simulation/lid-pressure/` | ✅ 4 solved P2 meshes (`42,564` DOFs, `<2%` conv.) | ⚠️ `100 × 70 × 25 mm` housing; assumed polymer (`E=2000 MPa`), `10 N` load, non-IS bench prototype |
@@ -92,7 +92,7 @@ A core engineering principle of PRAN RAKSHAK ([[DECISIONS#ADR-002 · Strict Evid
 
 - **Repo root:** `C:/Users/Srivarsan/Desktop/PranRakshak`
 - **Obsidian Folder:** `C:/Users/Srivarsan/Documents/Obsidian Vault/Projects/PranRakshak`
-- **Knowledge Base Git Repo:** [GitHub `SrivarsanK/PranRakshak-KB` (Private)](https://github.com/SrivarsanK/PranRakshak-KB)
+- **Knowledge Base Git Repo:** [GitHub `SrivarsanK/PranRakshak-KB` (Private)](https://github.com/SrivarsanK/PranRakshak-KB) · [[README|📖 Obsidian & Teammate Setup (`README.md`)]] · [[AGENTS|🤖 AI Agent Guide (`AGENTS.md`)]]
 - **NotebookLM Brain:** [`cb64a3ed-66ca-4fd2-86ce-000639111ed5`](https://notebook.google.com/notebook/cb64a3ed-66ca-4fd2-86ce-000639111ed5) (`PranRakshak — Project Brain`, synced via `ctx sync --all`)
 - **Deep Research:** `ctx research "<topic>"` → writes cited report to `04-Research/` → syncs to NotebookLM
 - **Quick Note:** `ctx note "<decision or progress>"` → appends to `05-Sessions/`
